@@ -4,7 +4,7 @@
 
 此為[桌遊模擬器](https://store.steampowered.com/app/286160/Tabletop_Simulator/)的繁體中文（台灣）翻譯模組。
 
-適用於 lagacy 舊版的模組：[legacy](./legacy/)
+適用於 legacy 舊版的模組：[legacy](./legacy/)
 
 本翻譯使用 LLM 進行初步翻譯，
 而後進行校正、在地化、用詞統一之處理。
