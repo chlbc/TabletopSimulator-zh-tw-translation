@@ -14,7 +14,7 @@
 
 ## 下載
 
-- [Steam Workshop Link - 繁體中文化（台灣）／Traditional Chinese (Taiwan) Translation／zh-tw](https://steamcommunity.com/sharedfiles/filedetails/?id=3859536280)
+- [Steam 工作坊－繁體中文化（台灣）／Traditional Chinese (Taiwan) Translation／zh-tw](https://steamcommunity.com/sharedfiles/filedetails/?id=3859536280)
 - [Steam 工作坊－繁體中文化（台灣）legacy 版／Traditional Chinese (Taiwan) Translation for Legacy Version／zh-TW](https://steamcommunity.com/sharedfiles/filedetails/?id=3578945113)
 
 ---
@@ -35,4 +35,4 @@ feel free to submit an issue, discussion or PR.
 ## Download
 
 - [Steam Workshop Link - 繁體中文化（台灣）／Traditional Chinese (Taiwan) Translation／zh-tw](https://steamcommunity.com/sharedfiles/filedetails/?id=3859536280)
-- [Steam 工作坊－繁體中文化（台灣）legacy 版／Traditional Chinese (Taiwan) Translation for Legacy Version／zh-TW](https://steamcommunity.com/sharedfiles/filedetails/?id=3578945113)
+- [Steam Workshop Link - 繁體中文化（台灣）legacy 版／Traditional Chinese (Taiwan) Translation for Legacy Version／zh-TW](https://steamcommunity.com/sharedfiles/filedetails/?id=3578945113)
