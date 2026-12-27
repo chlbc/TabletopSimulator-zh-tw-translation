@@ -1984,7 +1984,7 @@ linelong,,"The line tool can be used for basic measuring, or click it to ping th
 You may hold the line tool key (default: TAB)  to activate this while in other modes.  Doing so while holding an object will measure from the pickup point (Auto mode only).  ","直線工具可用於基本測量，或是點擊它來提示某一區域。
 
 您可以按住直線工具快速鍵（預設：TAB 鍵）來在其他模式中啟用此動作。例如在拿取物件時會測量從起點起的長度（僅限自動模式）。"
-localized_language,Name of current language in that language,Traditional Chinese,繁體中文
+localized_language,Name of current language in that language,English,繁體中文
 movelong,,"Use to move an object in space.
 <Ctrl> Snap move.
 <Shift> Screen space translation.","用於空間中移動物件。
