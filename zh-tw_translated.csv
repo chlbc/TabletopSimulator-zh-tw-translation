@@ -355,7 +355,7 @@ ui.settings.other.chat.filter.tooltip,Chat setting help for filtering offensive 
 ui.objects.jigsaw.check.button,Jigsaw context action checking whether puzzle pieces are correctly placed. Imperative verb.,Check,檢查
 ui.main_menu.patch_notes.button,Main-menu invitation to view notes for the latest game update.,Check Out the Patch!,快來看看更新內容！
 ui.settings.controls.controller.tooltip,Input setting help enabling gamepad controls.,Check this to enable controller input.,勾選以啟用控制器輸入。
-ui.settings.controls.touch.legacy_tooltip,Legacy input setting help warning about old touch-mode mouse limitations. Preserve until the current setting behavior is separately confirmed.,Check this to enable touch support. Note: This currently stops mouse input from working properly while enabled.,勾選以啟用觸控支援。注意：啟用期間目前會導致滑鼠輸入無法正常運作。
+ui.settings.controls.touch.legacy_tooltip,Help for Enable Touch Input in Settings > Controls. Touch gestures take priority over the mouse during contact.,Enables touchscreen gestures and controls. Mouse input is temporarily paused while touching the screen.,啟用觸控螢幕的手勢與控制。在觸碰螢幕時，滑鼠輸入會暫時停用。
 ui.games.classic.checkers.name,Classic board game name: checkers/draughts. Use the established local name.,Checkers,西洋跳棋
 ui.games.classic.chess.name,Classic board game name: chess.,Chess,西洋棋
 ui.objects.containers.chest.name,"Object library name for a storage chest, not a body part.",Chest,箱子
@@ -3292,7 +3292,7 @@ ui.settings.interface.tabletop_hand.tooltip,Settings > Other > 3D Cursor help. L
 ui.settings.interface.colour_icons.label,Settings > Interface preference: Colour Icons. Switches built-in UI icons between plain and coloured.,Color Icons,彩色圖示
 ui.settings.interface.colour_icons.tooltip,Help for Settings > Interface > Colour Icons.,"Shows icons in color: the theme's colors for meanings such as success, caution and danger, and fixed colors for things like folders and stars.",以彩色顯示圖示：表示成功、注意與危險等意義時使用主題的顏色，資料夾與星號等則使用固定顏色。
 ui.chat.keep_messages_visible.tooltip,Chat settings hover help. Keeps message text visible when the panel closes or auto-collapses; does not keep controls open.,Keep message text visible when the chat panel is collapsed.,聊天面板收合時，仍保持訊息文字可見。
-ui.chat.reset.tooltip,Chat settings Reset button hover help. Restores preferences and the saved chat panel dimensions.,Restore chat settings and panel size to defaults.,將聊天設定與面板大小還原為預設值。
+ui.chat.reset.tooltip,Chat settings Reset button hover help. Restores preferences and the saved panel size and position.,"Restore chat settings, size and position to defaults.",將聊天設定、大小與位置還原為預設值。
 ui.common.rich_text.bold.tooltip,Shared visual BBCode editor toolbar tooltip. Bold applies to the selected text or subsequent typing; undo and redo affect this document only.,Bold,粗體
 ui.common.rich_text.italic.tooltip,Shared visual BBCode editor toolbar tooltip. Italic applies to the selected text or subsequent typing; undo and redo affect this document only.,Italic,斜體
 ui.common.rich_text.underline.tooltip,Shared visual BBCode editor toolbar tooltip. Underline applies to the selected text or subsequent typing; undo and redo affect this document only.,Underline,底線
@@ -4491,7 +4491,7 @@ ui.settings.language.coverage.progress,Selected translation summary. {0} is the 
 ui.settings.language.expand.action,Action on an editable local translation. Appends missing player-facing keys to the same CSV so the author can translate beyond core gameplay.,Add Remaining Keys,新增剩餘的索引鍵
 ui.authoring.screen_fit,Visual UI screen placement that shrinks an oversized document to fit the player viewport.,Fit to Screen,符合螢幕
 ui.game_options.game_info.playing_time_minutes.label,Game Info and Workshop upload label for the editable range of expected game durations in minutes.,Playing Time (minutes),遊玩時間（分鐘）
-ui.server_browser.refresh_retry_later,Server Browser status when Steam returns directory response 4 after a refresh. Ask the player to pause before retrying. Shown with or without visible servers.,Steam may be limiting server list refreshes. Wait a moment and try again.,Steam 可能正在限制伺服器清單的重新整理次數。請稍候片刻後再試一次。
+ui.server_browser.refresh_retry_later,Server Browser empty state and detailed tooltip when Steam returns directory response 4.,Steam may be limiting server list refreshes. Wait a moment and try again.,Steam 可能正在限制伺服器清單的重新整理次數。請稍候片刻後再試一次。
 ui.authoring.preview_hand,Visual UI style inspector: whether an object's UI shows in the on-screen hand preview at the bottom of the screen. Applies to a control or named part and its contents; no gameplay action.,Preview in hand,在手牌中預覽
 ui.authoring.preview_inspect,"Visual UI style inspector: whether an object's UI shows when the object is inspected, on the desktop (Alt) or held up for a closer look in VR. Applies to a control or named part and its contents; no gameplay action.",Preview in Inspect,在檢視中預覽
 ui.authoring.preview_thumbnail,"Visual UI style inspector: whether an object's UI shows in object thumbnails, such as a container's search. Applies to a control or named part and its contents; no gameplay action.",Preview in thumbnails,在縮圖中預覽
@@ -4994,3 +4994,4 @@ We recommend using XML UI for published mods.","[b]視覺化 UI 目前處於 Alp
 
 建議已發佈的模組使用 XML UI。"
 ui.ui_builder.visual_ui.alpha_continue,Button to enter Visual UI after acknowledging that future updates may break mods.,Continue Anyway,仍要繼續
+ui.server_browser.refresh.stale,Brief warning beside the server count when a Steam refresh fails but earlier results remain visible.,List may be out of date.,清單可能已過時。
