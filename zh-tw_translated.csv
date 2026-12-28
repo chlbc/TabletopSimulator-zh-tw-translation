@@ -230,8 +230,8 @@ ui.settings.other.pdf.page_opacity.label,PDF/book preference controlling page tr
 ui.settings.other.pdf.controls_opacity.label,PDF/book preference controlling UI controls' transparency.,Book UI Opacity,書籍 UI 不透明度
 ui.game_options.grid.snapping.both.label,Grid-snap mode allowing objects to snap to either grid lines or cell centers.,Both,兩者
 ui.custom.table.bottom_image.label,Custom table image field for the underside of the table.,Bottom Image,底部圖片
-ui.custom.table.image.tooltip,"Custom Rectangle table image field help. The image is stretched across the whole tabletop, which is about 5:3 (width:height); 4096 x 2443 is an example size in pixels. Preserve the ratio and dimensions.","The tabletop image, stretched to fill the table. The rectangle table is about 5:3, for example 4096 × 2443.",桌面圖片，會被拉伸以填滿桌面。長方形桌面的比例約為 5:3，例如 4096 × 2443。
-ui.custom.table_square.image.tooltip,Custom Square table image field help. The square table needs a square (1:1) image; 4096 x 4096 is an example size in pixels. Preserve the ratio and dimensions.,"The tabletop image. The square table needs a square (1:1) image, for example 4096 × 4096.",桌面圖片。正方形桌面需要正方形（1:1）的圖片，例如 4096 × 4096。
+ui.custom.table.image.tooltip,"Custom Rectangle table image field help. The image is stretched across the whole tabletop, which is about 5:3 (width:height); 4096 x 2443 is an example size in pixels. Preserve the ratio and dimensions.","The tabletop image, stretched to fill the table. The rectangle table is about 5:3, for example 4096 x 2443.",桌面圖片，會被拉伸以填滿桌子。長方形桌子的比例約為 5:3，例如 4096 x 2443。
+ui.custom.table_square.image.tooltip,Custom Square table image field help. The square table needs a square (1:1) image; 4096 x 4096 is an example size in pixels. Preserve the ratio and dimensions.,"The tabletop image. The square table needs a square (1:1) image, for example 4096 x 4096.",桌面圖片。正方形桌子需要正方形（1:1）的圖片，例如 4096 x 4096。
 ui.object_menu.physics.bounciness.label,Object physics setting controlling how much collisions make an object bounce.,Bounciness,彈性
 ui.objects.containers.bowl.name,Object library name for a bowl used to hold tabletop pieces.,Bowl,碗
 ui.objects.containers.box.name,Object library name for a box used to hold tabletop pieces.,Box,盒子
@@ -701,7 +701,7 @@ ui.files.reveal.finder.button,macOS action opening the system file browser Finde
 ui.settings.vr.selection.fixed.label,VR selection-style option using fixed selection positioning; keep short.,Fixed,固定
 ui.notes.font.tooltip,Notes toolbar icon toggling between normal and fixed-width typefaces.,Font,字型
 ui.custom.cards.face.label,"Custom card/deck image field for the visible playing faces, as opposed to card backs.",Face,正面
-ui.custom.deck.face.tooltip,"Custom Deck card-sheet face image help: one image containing the card fronts arranged in a grid whose columns and rows match the Width and Height fields (default 10 x 7). When the Back Is Hidden option is off, the last grid slot holds the hidden card shown for concealed cards; when it is on, the back image is used instead. Width, Height and Back Is Hidden are field names; use their existing translations.","One image with the card fronts in a grid matching Width and Height (10 × 7 by default). Unless Back Is Hidden is on, the last slot is used for the hidden card.",一張圖片，內含依寬度與高度排列成格狀的卡牌正面（預設為 10 × 7）。除非開啟「背面為隱藏」，否則最後一格會用於隱藏的卡牌。
+ui.custom.deck.face.tooltip,"Custom Deck card-sheet face image help: one image containing the card fronts arranged in a grid whose columns and rows match the Width and Height fields (default 10 x 7). When the Back Is Hidden option is off, the last grid slot holds the hidden card shown for concealed cards; when it is on, the back image is used instead. Width, Height and Back Is Hidden are field names; use their existing translations.","One image with the card fronts in a grid matching Width and Height (10 x 7 by default). Unless Back Is Hidden is on, the last slot is used for the hidden card.",一張圖片，內含依「寬度」與「高度」排列成格狀的卡牌正面（預設為 10 x 7）。除非開啟「背面為隱藏」，否則最後一格會用於隱藏的卡牌。
 ui.layout_zone.trigger.face_down.label,Layout-zone checkbox including face-down objects when deciding which objects trigger layout.,Face-Down,背面朝上
 ui.layout_zone.trigger.face_up.label,Layout-zone checkbox including face-up objects when deciding which objects trigger layout.,Face-Up,正面朝上
 ui.layout_zone.facing.label,Layout-zone field controlling objects' face orientation after arrangement.,Facing,朝向
@@ -1405,7 +1405,7 @@ ui.common.position.label,"Spatial position field or section heading for an objec
 ui.joint.connected_anchor.tooltip,Joint tooltip for its anchor coordinates relative to the connected Rigidbody; Rigidbody is Unity's physical-body type. Context: UI/MenuForm.cs.,Position of the anchor relative to the connected Rigidbody.,錨點相對於所連接剛體的位置。
 ui.settings.graphics.post_aa.label,Graphics setting for post-processing anti-aliasing. Context: Settings/Config/ConfigGraphics.cs.,Post AA,後處理反鋸齒
 ui.settings.graphics.sharpen.tooltip,Graphics tooltip explaining the sharpening filter's texture clarity effect. Context: Settings/Config/ConfigGraphics.cs.,Post processing sharpen effect to enhance the clarity of textures.,後處理銳化效果，可提昇貼圖的清晰度。
-ui.help.drawing.precision.description,"Drawing help for locked surfaces, color and line thickness; preserve +/- key notation.","Precise drawing, draw on locked objects, and change the color. +/- to scale the thickness.",精準繪圖，可在已鎖定的物件上繪製並變更顏色。按 +/- 可調整粗細。
+ui.help.drawing.precision.description,Drawing help for surfaces and stroke thickness. Preserve +/- key notation.,Draw on the table or on objects. Use +/- to change line thickness.,在桌面或物件上繪圖。使用 +/- 可調整線條粗細。
 ui.settings.graphics.quality_preset.label,Graphics setting selecting a predefined quality level. Context: Settings/Config/ConfigDisplay.cs.,Preset Quality,預設品質組合
 ui.settings.presets.label,Label for a collection of predefined setting combinations.,Presets,預設組合
 ui.tutorial.camera.reset_mouse.instruction,Tutorial instruction to restore the default camera view with Space. Preserve control tokens <Space>.,Press <Space> to reset the camera.,按下 <Space> 即可重設視角。
@@ -1785,7 +1785,7 @@ ui.games.dlc_games.store.action,Library action to open the Steam store page for 
 ui.settings.general.modding.mod_caching.tooltip,Preference tooltip explaining caching mod data on local disk for faster loading.,Store mod data on disk to speed up mod loading.,將模組資料儲存在磁碟上，以加快模組載入速度。
 ui.custom_object.type.figurine.tooltip,Figurine object-type description: it straightens upright when picked up.,Straightens upright when picked up.,拿起時會自動擺正。
 ui.games.genre.strategy.label,Game genre tag for strategy games.,Strategy Games,策略遊戲
-ui.material.specular_intensity.tooltip,Material tooltip explaining reflective strength from matte to shiny.,"Strength of the object’s reflectiveness. Higher = Shiny, Lower = Matte.",物件反射的強度。較高＝閃亮，較低＝霧面。
+ui.material.specular_intensity.tooltip,Material tooltip explaining reflective strength from matte to shiny.,"Strength of the object's reflectiveness. Higher = Shiny, Lower = Matte.",物件反光的強度。較高＝閃亮，較低＝霧面。
 ui.custom_object.stretch_aspect.label,Custom-image object checkbox stretching the object to its image's aspect ratio.,Stretch to Aspect Ratio,拉伸至長寬比
 ui.jigsaw.style.label,Custom jigsaw puzzle selector for the shape/style of puzzle pieces.,Style,樣式
 ui.objects.suit.suns.name,"Library group for the Suns fantasy suit; preserve consistency across coins, dice, and square pieces.",Suns,太陽
@@ -1816,7 +1816,7 @@ ui.input.key.tab.label,Name of the Tab keyboard key in control hints.,Tab,Tab
 ui.legacy.sample_tab.label,Retained legacy sample-tab caption; no current runtime caller found.,Tab1,分頁 1
 ui.settings.table.title,Settings category for the tabletop's appearance.,Table,桌面
 ui.input.table.flip.action,Game control for flipping the entire table.,Table Flip,翻桌
-ui.help.tables.description,"Help explaining built-in table sizes, player seat counts, and the Hands Zone Tool.","Tables are where you play games, just like in real life. The smallest table is the square table which sits a max of 4 players. The hexagon table seats a max of 6 players. The custom rectangle table seats 10 players and all other tables hold a max of 8 players. Seats can be customized using the ""Hands Zone Tool"".",桌子是您們玩遊戲的地方，就像現實中一樣。最小的桌子是正方形桌，最多可坐 4 位玩家；六邊形桌最多可坐 6 位玩家；自訂長方形桌可坐 10 位玩家，其他所有桌子最多可坐 8 位玩家。座位可以使用「手牌區域工具」自訂。
+ui.help.tables.description,"Help explaining built-in table sizes, player seat counts, and the Hands Zone Tool.","Tables are where you play games, just like in real life. The smallest table is the square table which sits a max of 4 players. The hexagon table seats a max of 6 players. The custom rectangle table seats 10 players and all other tables hold a max of 8 players. Seats can be customized using the ""Hands Zone Tool"".",桌子是你們玩遊戲的地方，就像現實中一樣。最小的桌子是正方形桌，最多可坐 4 位玩家；六邊形桌最多可坐 6 位玩家；自訂長方形桌可坐 10 位玩家，其他所有桌子最多可坐 8 位玩家。座位可以使用「手牌區域工具」自訂。
 ui.help.tables.link_description,Short description for table selection and its contextual help. The shared help button adds the documentation action separately.,Choose a table for your game.,為您的遊戲選擇一張桌子。
 ui.objects.tablet.name,Library name of the tabletop web-browsing tablet object.,Tablet,平板電腦
 ui.vr.beta.title,Legacy VR title naming Tabletop Simulator VR Beta; retain the product name.,Tabletop Simulator VR Beta,桌遊模擬器 VR 測試版
@@ -1866,7 +1866,7 @@ ui.multiplayer.host_server.name.tooltip,Server-name field tooltip explaining the
 ui.common.asset_url.name.tooltip,Asset editor tooltip for a user-chosen asset name.,The name of the asset.,資產的名稱。
 ui.music.track_name.tooltip,Music editor tooltip for a user-chosen audio track name.,The name of the audio asset.,音訊資產的名稱。
 ui.decals.name.tooltip,Decal editor tooltip for a user-chosen decal name.,The name of the decal.,貼花的名稱。
-ui.settings.display.resolution.tooltip,Resolution tooltip recommending the monitor's native pixel dimensions.,The number of pixels used to render the game. We recommend matching your monitor’s resolution.,用來算繪遊戲的像素數量。建議與您的螢幕解析度一致。
+ui.settings.display.resolution.tooltip,Resolution tooltip recommending the monitor's native pixel dimensions.,The number of pixels used to render the game. We recommend matching your monitor's resolution.,用來算繪遊戲的像素數量。建議與您的螢幕解析度一致。
 ui.custom_object.stretch_aspect.tooltip,Custom object tooltip explaining stretching to match the image's width-to-height ratio.,The object will stretch to match the aspect ratio of the supplied image.,物件會被拉伸以符合所提供圖片的長寬比。
 ui.multiplayer.host_server.password.tooltip,Server-password field tooltip explaining that passwords apply to public servers.,The password for the server. Only usable for public servers.,伺服器的密碼。僅適用於公開伺服器。
 ui.help.points.description,Legacy snap-tool help distinguishing world snap points from points attached to locked objects.,The Points tool creates snap points and rotation snap points to make placing objects easier. Clicking an unlocked object places the snap point at that position. Clicking a locked object attaches the snap point to that object.,點位工具可建立吸附點與旋轉吸附點，讓擺放物件更容易。點擊未鎖定的物件，會將吸附點放在該位置；點擊已鎖定的物件，則會將吸附點附加到該物件上。
@@ -1894,7 +1894,7 @@ ui.objects.figurine.thief.name,Library name of the fantasy thief miniature.,Thie
 ui.tools.draw.thin.option,Drawing/line tool choice for a thin stroke.,Thin,細
 ui.help.current_menu.label,Help context label referring to the menu currently open.,This Menu,此選單
 ui.settings.network_access.local_computer.label,Network-permission destination referring to a service on this computer.,This Computer,這台電腦
-ui.game_options.hands.hiding.tooltip,Hand settings tooltip describing how objects are concealed in players' card areas.,This determines how objects are hidden in players’ hands.,決定物件在玩家手牌中的隱藏方式。
+ui.game_options.hands.hiding.tooltip,Hand settings tooltip describing how objects are concealed in players' card areas.,This determines how objects are hidden in players' hands.,決定物件在玩家手牌中的隱藏方式。
 ui.files.folder_name_invalid.error,File-browser error when a folder name is not allowed.,This folder name is not allowed.,不允許使用這個資料夾名稱。
 ui.help.joints.description,"Help introducing joints for building moving wheels, spinners, and connected mechanisms.","This is an advanced feature that gives you more control on how multiple objects work together. You can create moving wheels, spinners, and much more.",這是進階功能，讓您能更精細地控制多個物件如何協同運作。您可以製作會動的輪子、旋轉裝置等等。
 ui.help.physics_materials.description,Help introducing advanced object physics and material editing.,This advanced feature gives you control over the physics and materials of objects.,這項進階功能讓您控制物件的物理特性與材質。
@@ -1941,7 +1941,7 @@ ui.input.tool.label,Control label for activating a tabletop editing tool.,Tool,�
 ui.settings.vr.colored_tool_icon.label,VR preference displaying the current tool icon in color.,Tool Icon Colored,工具圖示彩色
 ui.tools.attach.help,Attach-tool instruction; {0} is the drag/grab binding. Attached objects become part of the target object.,Drag {0} from one object onto another to attach it. The attached object becomes part of the other object.,拖曳 {0}，從一個物件拖到另一個物件上即可附加。被附加的物件會成為另一個物件的一部分。
 ui.tools.decal.help,"Decal-tool instruction; {0} places/removes, {2} changes size, {3} rotates. Keep binding placeholders.",Click {0} to place or remove a decal. Change its size {2} and rotation {3} before placing it.,點擊 {0} 以放置或移除貼花。放置前可變更其大小 {2} 與旋轉 {3}。
-ui.tools.draw.help,"Drawing-tool instruction; {0} draws, {2} changes thickness, {1} cancels the stroke. Draw only on locked objects.","Drag {0} to draw on locked objects. Change thickness {2}, or cancel the current stroke {1}.",拖曳 {0} 以在已鎖定的物件上繪圖。可變更粗細 {2}，或取消目前的筆劃 {1}。
+ui.tools.draw.help,"Drawing-tool instruction. {0} draws, {2} changes thickness, {1} cancels the stroke.","Drag {0} to draw on the table or an object. Change thickness {2}, or cancel the current stroke {1}.",拖曳 {0} 以在桌面或物件上繪圖。可變更粗細 {2}，或取消目前的筆劃 {1}。
 ui.tools.erase.help,Eraser-tool instruction; {0} is the drag/grab binding used to erase drawings.,Drag {0} over a drawing to erase it.,在繪圖上拖曳 {0} 即可擦除。
 ui.tools.fixed_joint.help,"Fixed-joint instruction; {0} drags between objects, {1} opens object options. Objects stay separate.",Drag {0} between objects to join them rigidly while keeping them separate objects. Open object options {1} and choose Joint to edit the connection.,在物件之間拖曳 {0}，即可將它們牢固地接在一起，同時仍保持為獨立物件。開啟物件選項 {1} 並選擇「關節」即可編輯連接。
 ui.tools.flick.help,"Flick-tool instruction; {0} is the drag binding, whose direction and distance set aim and strength.","Drag {0} from an object to aim and set the strength, then release to flick it.",從物件上拖曳 {0} 來瞄準並設定力道，然後放開即可彈射。
@@ -2044,7 +2044,7 @@ ui.custom_assetbundle.url.tooltip,"Custom AssetBundle field help. An AssetBundle
 ui.custom_pdf.url.tooltip,Custom PDF field help: the PDF document the object displays.,The PDF to show.,要顯示的 PDF。
 ui.music.url.tooltip,Music menu and audio component URL field help: the audio track that plays.,The audio track to play.,要播放的音訊曲目。
 ui.common.asset_url.image_url.tooltip,"Generic help for an object's image URL field, shown above the shared help that explains how to supply a file. Says only what the image is for.",The image for this object.,此物件的圖片。
-ui.common.asset_url.lut_image.tooltip,"Game Options > Lighting, Custom LUT field help. A LUT is a 256x16 color-grading lookup texture; Save Template is the button beside the field that exports a neutral LUT to edit. Preserve LUT and the dimensions.",A 256 × 16 color-grading strip. Use Save Template for a neutral starting point.,256 × 16 的色彩分級色條。請使用「儲存範本」取得中性的起始範本。
+ui.common.asset_url.lut_image.tooltip,"Game Options > Lighting, Custom LUT field help. A LUT is a 256x16 color-grading lookup texture; Save Template is the button beside the field that exports a neutral LUT to edit. Preserve LUT and the dimensions.",A 256 x 16 color-grading strip. Use Save Template for a neutral starting point.,256 x 16 的色彩分級色條。請使用「儲存範本」取得中性的起始範本。
 ui.common.asset_url.choose_file.tooltip,"Tooltip for the folder button inside asset URL fields. It opens the asset picker, where the player chooses a file from their computer, their Steam Cloud, or the current game's assets. Cloud means the player's Steam Cloud files.","Choose a file from your computer, your Cloud, or this game",從您的電腦、雲端或此遊戲中選擇檔案
 ui.custom_token.image_url.tooltip,"Custom Token image field help. The token's outline is traced from the image's transparency, so a transparent PNG shapes the token.",The token's image. Use a PNG with transparency to shape the token.,標記物的圖片。請使用具有透明度的 PNG 來塑造標記物的形狀。
 ui.custom_model.url.tooltip,Custom Model mesh field help. The model must be triangulated (all faces split into triangles) in the modeling program before import.,The model file. Triangulate the model before importing it.,模型檔案。匯入前請先將模型三角化。
@@ -2125,7 +2125,7 @@ ui.game_options.grid.snapping.tooltip,Grid tooltip explaining drop-to-nearest-gr
 ui.object.toggles.sticky.tooltip,Object tooltip explaining that objects resting on it are carried along when it is picked up.,"When this object is picked up, objects above it are attached to it.",拿起此物件時，位於它上方的物件會附加到它身上。
 ui.input.rotation_step.tooltip,Rotation setting tooltip for the number of degrees per rotation step.,The number of degrees objects turn by when rotated.,物件旋轉時每次轉動的角度。
 ui.tools.measure.log.tooltip,Measurement option tooltip for logging all players' measurements to chat.,Whether to log all players' measurements to the chat window.,是否將所有玩家的測量結果記錄到聊天視窗。
-ui.tools.measure.units.tooltip,Line tool measurement units. Grid refers to the global table grid.,"Measure in inches, centimeters, or grid cells. Grid uses the cell size set in Game Options → Grid.",以英吋、公分或格線單位測量。格線單位使用「遊戲選項 → 格線」中設定的格子大小。
+ui.tools.measure.units.tooltip,Line tool measurement units. Grid refers to the global table grid.,"Measure in inches, centimeters, or grid cells. Grid uses the cell size set in Game Options > Grid.",以英吋、公分或格線單位測量。格線單位使用「遊戲選項 > 格線」中設定的格子大小。
 ui.help.drop_last.description,"Held-group help for the drop-last action, which releases the most recently grabbed item or the bottom of a stack. Use the action name without inventing a platform chord.","While holding a group of objects, use the drop-last control to drop the last item grabbed. This can also drop the bottom card of a deck or an item from a stack.",拿著一群物件時，使用放下最後一個的操作可放下最後抓取的項目。這也可以用來放下牌堆最底部的卡牌，或堆疊中的某個項目。
 ui.help.flip_alternate.description,Held-object help for flipping on an alternate axis using the appropriate modifier and flip control. Do not hard-code a platform modifier.,"While holding an object, use the alternate-axis modifier with the flip control to flip on the other axis. You can also combine it with the middle mouse button.",拿著物件時，搭配翻面操作使用另一軸向修飾鍵，即可沿著另一個軸向翻轉。您也可以搭配滑鼠中鍵使用。
 ui.help.peek.description,Help for privately viewing the reverse of a hovered card or object. Other players see an eye indicator while someone peeks.,Hover over a card or object and use the peek control to see the back. An eye icon above the object tells other players that someone is peeking.,將游標停在卡牌或物件上，並使用偷看操作來查看背面。物件上方的眼睛圖示會讓其他玩家知道有人正在偷看。
@@ -2171,7 +2171,7 @@ ui.tutorial.box_selection.gamepad_instruction,Legacy gamepad selection-box instr
 ui.help.interface_visibility.description,Help pointing to Configuration/UI settings for hiding individual interface sections.,You can also hide individual parts of the interface in the Configuration/UI menu.,您也可以在「設定／介面」選單中隱藏介面的個別部分。
 ui.help.player_permissions.description,Session help explaining global permissions for other players that persist between saves.,You can change the permissions for other players. These are global settings that persist between saves.,您可以變更其他玩家的權限。這些是全域設定，會在存檔之間保留。
 ui.help.physics.description,"Session help introducing physics mode, gravity, and room size per game.","You can change the physics mode, gravity, and room size for each game.",您可以為每個遊戲變更物理模式、重力與空間大小。
-ui.help.game_tags.description,Session help explaining tags used for in-game and Steam Workshop searches.,You can change the game’s tags used for in-game and Steam Workshop searches.,您可以變更遊戲的標籤，這些標籤會用於遊戲內與 Steam 工作坊的搜尋。
+ui.help.game_tags.description,Session help explaining tags used for in-game and Steam Workshop searches.,You can change the game's tags used for in-game and Steam Workshop searches.,您可以變更遊戲的標籤，這些標籤會用於遊戲內與 Steam 工作坊的搜尋。
 ui.tutorial.box_selection.binding_instruction,Legacy tutorial instruction; {0} is the drag/selection binding inside angle brackets. Preserve the line break.,"You can grab more than one object by
 <{0}> dragging a box selection.","您可以用 <{0}> 拖曳出框選範圍，
 一次抓取多個物件。"
@@ -2204,7 +2204,7 @@ Then drop the card on top of the deck.","您需要按 <X> 將它翻面，才能�
 ui.tutorial.stack_card.touch_instruction,Touch tutorial instruction to double-tap a card to flip it before stacking it on the deck.,"Double-tap to flip the card so it stacks.
 Then drop it on top of the deck.","輕點兩下將卡牌翻面，才能堆疊起來。
 然後把它放到牌堆最上方。"
-ui.workshop.upload_success.description,Successful Workshop upload message explaining that the item ID is needed for future updates.,Your Workshop upload was successful! Save this number to update the mod in the future. (You can also find it in your mod’s URL.),您的工作坊上傳成功了！請儲存這個數字，以便日後更新模組。（您也可以在模組的網址中找到它。）
+ui.workshop.upload_success.description,Successful Workshop upload message explaining that the item ID is needed for future updates.,Your Workshop upload was successful! Save this number to update the mod in the future. (You can also find it in your mod's URL.),您的工作坊上傳成功了！請儲存這個數字，以便日後更新模組。（您也可以在模組的網址中找到它。）
 ui.object_menu.zone.title,Object-menu section for editing the selected rectangular zone.,Zone,區域
 ui.zones.fog.help,"Fog-of-war zone instruction; {0} creates by dragging, {1} opens the zone object's menu.",Drag {0} to create a fog of war zone. Open its object menu {1} and choose Zone to adjust or reset the fog.,拖曳 {0} 以建立戰爭迷霧區域。開啟其物件選單 {1} 並選擇「區域」，即可調整或重設迷霧。
 ui.zones.hand.help,"Hand-zone instruction; {0} creates by dragging, {1} opens options. Hand means a player's private card area.",Drag {0} to create a hand zone. Open its object menu {1} and choose Zone to change its player color and options.,拖曳 {0} 以建立手牌區域。開啟其物件選單 {1} 並選擇「區域」，即可變更其玩家顏色與選項。
@@ -2630,7 +2630,7 @@ ui.objects.notecard.instructions,Default instructional body on an empty notecard
 4. [b]BBCode[/b] [i]也[/i] [u]可以使用[/u][ff0000]！"
 ui.objects.pdf.previous_page.tooltip,Button on the physical PDF object: go to the previous page.,Previous Page,上一頁
 ui.objects.browser.popout.tooltip,Physical tablet/PDF button: open the content in an on-screen window.,Popout to Screen,彈出至畫面
-ui.feedback.lut_dimensions.error,"Built-in player notification from Settings/Networked Options/LightingOptions.cs. Translate the complete message. Format arguments are player names, paths, object names or numeric slots and must remain intact.",Could not load the custom LUT. The image must be 256×16 pixels.,無法載入自訂 LUT。圖片必須為 256×16 像素。
+ui.feedback.lut_dimensions.error,"Built-in player notification from Settings/Networked Options/LightingOptions.cs. Translate the complete message. Format arguments are player names, paths, object names or numeric slots and must remain intact.",Could not load the custom LUT. The image must be 256 x 16 pixels.,無法載入自訂 LUT。圖片必須為 256 x 16 像素。
 ui.feedback.folder_name.error,"Built-in player notification from UI (NGUI + uGUI)/UIGridMenuCloud.cs. Translate the complete message. Format arguments are player names, paths, object names or numeric slots and must remain intact.",Folder name is invalid,資料夾名稱無效
 ui.feedback.object_name_required.error,"Built-in player notification from UI (NGUI + uGUI)/UIConfirmSaveObject.cs. Translate the complete message. Format arguments are player names, paths, object names or numeric slots and must remain intact.",Error: You must name your saved object(s).,錯誤：您必須為已儲存的物件命名。
 ui.feedback.steam_disconnected.error,"Built-in player notification from Networking/Network.cs. Translate the complete message. Format arguments are player names, paths, object names or numeric slots and must remain intact.",Not connected to Steam.,未連線至 Steam。
@@ -2869,7 +2869,7 @@ ui.settings.theme_editor.mode.components.tooltip,"Theme editor Components tab to
 ui.settings.theme_editor.components.pro_mode.label,Theme Editor Components toggle for editing the Pro layout of each interface element. This does not change the player’s Interface setting.,Edit Pro Mode,編輯專業模式
 ui.settings.theme_editor.components.pro_mode.tooltip,Theme Editor Components tooltip. Explains how the Pro Mode style list and preview inherit the regular styles.,The preview starts with regular styles. Changes apply wherever players use the Pro layout. This includes individual choices under Customize. Remove a style to restore the regular one.,預覽一開始使用一般樣式。變更會套用到玩家使用專業版面配置的所有地方，包含「自訂」下的個別選擇。移除樣式即可還原為一般樣式。
 ui.settings.theme_editor.components.unset.label,"Theme editor Components tab: value shown for a setting that has no value of its own, so the theme's colors and sliders decide it. Also the dropdown choice and field placeholder that clear a setting. Short label.",From Theme,來自主題
-ui.settings.theme_editor.components.help,Theme editor Components tab guidance. The quoted words are the label ui.settings.theme_editor.components.unset.label; use the same translation. Sliders are the theme's whole-interface size and shape sliders.,Anything left as “From Theme” follows the theme’s colors and sliders.,任何保留為「來自主題」的項目，都會跟隨主題的顏色與滑桿。
+ui.settings.theme_editor.components.help,Theme editor Components tab guidance. The quoted words are the label ui.settings.theme_editor.components.unset.label; use the same translation. Sliders are the theme's whole-interface size and shape sliders.,"Anything left as ""From Theme"" follows the theme's colors and sliders.",任何保留為「來自主題」的項目，都會跟隨主題的顏色與滑桿。
 ui.settings.theme_editor.components.component.label,"Theme editor Components tab: label of the dropdown choosing which kind of interface control to style (buttons, input fields, windows). Singular noun; a UI component, not a game piece.",Component,元件
 ui.settings.theme_editor.components.theme_color.tooltip,Theme editor Components tab: tooltip on the name of the theme color that currently paints an unset component setting. Selecting it opens that color in the theme's color list.,Follows this theme color. Select to edit it.,跟隨此主題顏色。選取即可編輯。
 ui.settings.theme_editor.components.reset.action,"Theme editor Components tab: button clearing every setting of the selected component in all interaction states, so it follows the theme again.",Reset Component,重設元件
@@ -2889,7 +2889,7 @@ ui.settings.theme_editor.undo.tooltip,Theme editor history button. Undo reverses
 ui.settings.theme_editor.redo.tooltip,Theme editor history button. Undo reverses the last committed theme edit or selection; Redo reapplies it.,Redo,重做
 ui.settings.theme_editor.workshop.publish,Theme Workshop publishing UI. Applies to a saved interface theme; Workshop is the Steam community content service.,Publish theme,發佈主題
 ui.settings.theme_editor.workshop.save_first,Theme Workshop publishing UI. Applies to a saved interface theme; Workshop is the Steam community content service.,Save the theme before publishing.,發佈前請先儲存主題。
-ui.settings.theme_editor.workshop.uploading,Theme Workshop publishing UI. Applies to a saved interface theme; Workshop is the Steam community content service.,Uploading theme…,正在上傳主題…
+ui.settings.theme_editor.workshop.uploading,Theme Workshop publishing UI. Applies to a saved interface theme; Workshop is the Steam community content service.,Uploading theme...,正在上傳主題…
 ui.settings.theme_editor.workshop.unavailable,Theme Workshop publishing UI. Applies to a saved interface theme; Workshop is the Steam community content service.,Theme publishing is not available yet.,目前尚無法發佈主題。
 ui.settings.theme_editor.workshop.failed,Theme Workshop publishing UI. Applies to a saved interface theme; Workshop is the Steam community content service.,Theme upload failed. Please try again.,主題上傳失敗，請再試一次。
 ui.settings.theme_editor.workshop.success,Theme Workshop publishing UI. Applies to a saved interface theme; Workshop is the Steam community content service.,Theme uploaded. Review it on Workshop.,主題已上傳。請至工作坊審閱。
@@ -2954,11 +2954,11 @@ ui.modding.world.scripted.label,Compact filter showing objects with Lua code or 
 ui.modding.world.select.label,Empty inspector prompt asking the creator to select an object from the list or table.,Select an object,選擇一個物件
 ui.modding.world.frame.tooltip,Button or double-click action: center the desktop camera on the selected tabletop objects.,Frame selection on the table,在桌面上聚焦所選物件
 ui.modding.world.search.tooltip,Object Manager search field tooltip: searches loaded object metadata.,"Find by name, type, description or GUID",依名稱、類型、描述或 GUID 搜尋
-ui.modding.world.count.status,"Compact list status. {0} is the visible/total object count; {1} is the selected count, including selected objects hidden by the current filter.",{0} objects · {1} selected,{0} 個物件・已選取 {1} 個
+ui.modding.world.count.status,"Compact list status. {0} is the visible/total object count; {1} is the selected count, including selected objects hidden by the current filter.","{0} objects, {1} selected",{0} 個物件，已選取 {1} 個
 ui.modding.world.refresh.tooltip,Tooltip on the refresh icon in the World object inspector. Rebuilds the selected objects’ available actions and values without changing the objects.,Refresh object options,重新整理物件選項
 ui.modding.world.single_selection.tooltip,World object inspector tooltip for editor commands that require exactly one selected object; shown when multiple objects are selected.,Select one object to use this editor.,請選擇一個物件以使用此編輯器。
 ui.modding.world.checkboxes.tooltip,"Tooltip on the checkbox above the World window's object list. On, every object in the list has a checkbox, and clicking an object adds it to the selection or takes it out.",Checkboxes: click objects to select or deselect them,核取方塊：點擊物件即可選取或取消選取
-ui.modding.world.hidden_selection.status,"World object browser status shown when filters hide selected objects. {0} is the total selected count and {1} is the hidden selected count. Keep compact; hidden means filtered out of this list, not hidden in gameplay.",{0} selected · {1} hidden,已選取 {0} 個・已隱藏 {1} 個
+ui.modding.world.hidden_selection.status,"World object browser status shown when filters hide selected objects. {0} is the total selected count and {1} is the hidden selected count. Keep compact; hidden means filtered out of this list, not hidden in gameplay.","{0} selected, {1} hidden",已選取 {0} 個，已隱藏 {1} 個
 ui.modding.world.reveal_selection.action,World object browser action that clears search and filters and scrolls to the selected objects. Selection itself is preserved.,Reveal Selection,顯示選取項目
 ui.joints.connected_to.label,World joint inspector label before the name and GUID of the object attached to this joint. Clicking the object selects it.,Connected to,連接到
 ui.joints.motor.enabled.label,World hinge joint inspector checkbox. Enables the motor without erasing its saved force or velocity; enabling it disables the competing spring drive.,Motor Enabled,啟用馬達
@@ -3029,7 +3029,7 @@ ui.multiplayer.host_server.no_password,Inline explanation replacing the disabled
 ui.multiplayer.host_server.public_help,Inline explanation of Public server visibility; optional password still applies.,Anyone can find and join this table.,任何人都可以找到並加入這張桌子。
 ui.multiplayer.host_server.who_can_join,Caption for the host visibility selector.,Who Can Join?,誰可以加入？
 ui.games.search_all,Recovery action preserving the search query while switching to all installed game categories.,Search All Installed Games,搜尋所有已安裝的遊戲
-ui.games.search_scope,Persistent library search scope; {0} is the localized active category name. This search does not search the online Workshop.,{0} · Installed content,{0}・已安裝內容
+ui.games.search_scope,Persistent library search scope; {0} is the localized active category name. This search does not search the online Workshop.,{0} (installed content),{0}（已安裝內容）
 ui.game_options.title,"Menu title and action group for settings/actions affecting the shared table, rather than personal preferences.",Game Options,遊戲選項
 ui.scope.everyone,Persistent authority-scope explanation in Table options.,Affects everyone at the table,影響桌上所有人
 ui.scope.only_you,Persistent scope explanation in Personal settings. Does not imply the game state changes.,Only changes your interface and preferences,僅變更您的介面與偏好設定
@@ -3043,7 +3043,7 @@ ui.server_browser.global_count,"Global Steam in-game count, not the number of jo
 ui.session.clear_named,Destructive clear-table confirmation; {0} is the current game name. Does not delete save files.,Clear {0}? This removes the current table contents for everyone.,要清空 {0} 嗎？這會移除所有人目前桌上的內容。
 ui.session.current_table,Caption for the game being replaced or left in a session confirmation.,Current table,目前的桌子
 ui.session.handoff_unaccepted,Host handoff declined or timed out; the session has remained open.,"No player accepted host. Return to the table, retry, or end the session.",沒有玩家接手成為房主。請返回桌子重試，或結束此次遊戲。
-ui.session.host_leave_notice,"Warning below the host’s Main Menu departure question when other players are connected. Without another host, leaving ends the game for everyone. No formatting arguments.","You’re the host. If no one else takes over, the game will end for everyone.",您是房主。如果沒有其他人接手，遊戲將對所有人結束。
+ui.session.host_leave_notice,"Warning below the host's Main Menu departure question when other players are connected. Without another host, leaving ends the game for everyone. No formatting arguments.","You're the host. If no one else takes over, the game will end for everyone.",您是房主。如果沒有其他人接手，遊戲將對所有人結束。
 ui.session.last_auto_save,Caption for the last acknowledged automatic save of this table during this session.,Last autosave,上次自動存檔
 ui.session.last_manual_save,Caption for the last acknowledged manual save of this table during this session.,Last manual save,上次手動存檔
 ui.session.leave_button,Guest action to disconnect from the current table.,Leave table,離開桌子
@@ -3092,7 +3092,7 @@ ui.history.step_forward.tooltip,History arrow tooltip. Activating immediately re
 ui.history.snapshot_age.label,Age of a stored table snapshot measured from now. {0} is a nonnegative integer number of seconds. Also inserted into the Restore action.,{0} s ago,{0} 秒前
 ui.history.restore.action,"Primary History action. {0} is the localized age of the selected snapshot, such as 8 s ago. Immediately restores that selected timed snapshot.",Restore {0},還原 {0}
 ui.modding.game_assets.delete_failed.action,Delete objects and removable references using failed assets; host or promoted players only.,Delete All Failed,刪除所有失敗項目
-ui.modding.game_assets.delete_failed.confirmation,Confirm deletion of objects and removable references whose asset requests failed; existing files on disk are never deleted.,Delete all objects and removable references that use assets which failed to load?,要刪除所有使用載入失敗資產的物件與可移除的參照嗎？
+ui.modding.game_assets.delete_failed.confirmation,Confirm deletion of objects and removable references whose asset requests failed; existing files on disk are never deleted.,Delete all objects and removable references that use failed assets? This affects everyone at the table and includes assets whose errors you cleared locally.,要刪除所有使用載入失敗資產的物件與可移除的參照嗎？這會影響桌上所有人，並包含您已在本機清除錯誤的資產。
 ui.background.color.title,"Background library card for a configurable solid or three-stop vertical color background; short title. This changes only the visible background, not lighting.",Color Background,顏色背景
 ui.background.solid.option,Custom Background type dropdown choice: one uniform opaque color for the whole visual background.,Solid Color,純色
 ui.background.gradient.option,"Custom Background type dropdown choice: blend three opaque colors from top through middle to bottom, affecting the visual background only.",Vertical Gradient,垂直漸層
@@ -3102,7 +3102,7 @@ ui.background.bottom.label,"Custom Background gradient color picker label: color
 ui.music.idle.title,Music player heading when no track has been selected; short status title.,Nothing playing,沒有正在播放的內容
 ui.music.idle.hint,Music player idle instruction; tracks can be added or chosen from the playlist or built-in catalog.,Add or choose a track to begin.,新增或選擇一首曲目以開始。
 ui.music.load_failed.status,Music player status when its current audio fails to load; URL can be edited or shared playback retried with the retry button.,Couldn't load this track. Check its URL or retry playback.,無法載入此曲目。請檢查其網址或重試播放。
-ui.music.waiting.status,Music player status after this computer loads the track while shared playback waits for other players.,Waiting for other players…,等待其他玩家…
+ui.music.waiting.status,Music player status after this computer loads the track while shared playback waits for other players.,Waiting for other players...,等待其他玩家…
 ui.music.reorder.tooltip,Playlist track tooltip; drag a row to change playback order. Keyboard users can use the up/down buttons.,Drag to reorder the playlist.,拖曳以重新排列播放清單。
 ui.scripting.settings.effects.label,"Script window (the Lua code editor), Settings page: setting row title; dropdown: decorative background effect behind the code (none, gradient, glow...). Short label.",Effects,特效
 ui.settings.theme_editor.caution.label,"Game interface theme editor (Settings > Theme), Advanced mode: name of the theme colour used for cautions (things needing attention that aren't errors). Short label, noun.",Caution,注意
@@ -3267,7 +3267,7 @@ ui.modding.world.manage_tags.action,Secondary action in the World window header 
 ui.workshop.game_info.step,"First step heading in Workshop game publishing, before Workshop Details; the existing Game Info controls edit the loaded game.",1. Game Info,1. 遊戲資訊
 ui.workshop.details.step,"Second step heading in Workshop game publishing: title, description, thumbnail or target Workshop ID.",2. Workshop Details,2. 工作坊詳細資料
 ui.workshop.continue.action,"Button confirming the Game Info review and advancing to Workshop Details, without uploading anything.",Continue,繼續
-ui.workshop.game_info.description,"Short introduction to mandatory Game Info review for both new uploads and updates. These are live game settings, not a separate Workshop draft.",Review the current game’s information before publishing. Changes also update Game Info.,發佈前請先檢視目前遊戲的資訊。變更也會更新遊戲資訊。
+ui.workshop.game_info.description,"Short introduction to mandatory Game Info review for both new uploads and updates. These are live game settings, not a separate Workshop draft.",Review the current game's information before publishing. Changes also update Game Info.,發佈前請檢視目前遊戲的資訊。變更也會更新遊戲資訊。
 ui.workshop.game_info.incomplete,"Nonblocking notice when content type is Game and optional player count, play time, complexity or tags are unset. Authors may deliberately leave unknown information blank.","Some game details are unspecified. Fill them in if known, or continue with them blank.",部分遊戲詳細資料尚未指定。如果知道，請填入；否則可留白並繼續。
 ui.workshop.game_info.name_required,Validation shown in Workshop Game Info when the current game name is empty or whitespace.,Enter a game name to continue.,請輸入遊戲名稱以繼續。
 ui.workshop.game_info.type_required,"Validation shown in Workshop Game Info when Game Type has no selection. Types include Game, Objects, Map, Utility and Modding.",Choose a game type to continue.,請選擇遊戲類型以繼續。
@@ -3365,7 +3365,7 @@ ui.authoring.choice,"Visual UI editor: choice. A layout/style property, unit, co
 ui.authoring.choices,"Label for choices in a dropdown component, one authored entry per line.",Choices,選項
 ui.authoring.choose_field,"Visual UI editor: choose field. A layout/style property, unit, component or interaction state; not a gameplay action.",Choose a Model Field,選擇模型欄位
 ui.authoring.columns,"Visual UI editor: columns. A layout/style property, unit, component or interaction state; not a gameplay action.",Columns,欄
-ui.authoring.decrement,"Visual UI editor: decrement. A layout/style property, unit, component or interaction state; not a gameplay action.",−1,−1
+ui.authoring.decrement,"Visual UI editor: decrement. A layout/style property, unit, component or interaction state; not a gameplay action.",-1,-1
 ui.authoring.distribution,"Visual UI editor: distribution. A layout/style property, unit, component or interaction state; not a gameplay action.",Distribution,分佈
 ui.authoring.field,Palette item for an automatically labelled control bound to one declared model field.,Model Field,模型欄位
 ui.authoring.file_conflict,UI authoring Save error. Another editor changed/deleted the opened file; preserve the draft and ask the player to reopen or save to a different path.,The file changed elsewhere. Reopen it or save a new copy.,檔案已在別處變更。請重新開啟，或另存新檔。
@@ -3462,7 +3462,7 @@ ui.authoring.field_row,"Visual UI editor component: one labeled horizontal form 
 ui.authoring.icon_only,Visual UI editor button option: show only the icon in a compact square button. Preserve the caption as its tooltip and accessible description.,Icon Only,僅圖示
 ui.mods.disable,Protected local UI-mod recovery button. UI means user interface; mods are player modifications. The shortcut disables all mod UI locally and leaves source/data intact.,Disable UI Mods,停用 UI 模組
 ui.mods.enable,Protected local UI-mod recovery button. UI means user interface; mods are player modifications. The shortcut disables all mod UI locally and leaves source/data intact.,Enable UI Mods,啟用 UI 模組
-ui.mods.recovery_hint,Protected local UI-mod recovery button. UI means user interface; mods are player modifications. The shortcut disables all mod UI locally and leaves source/data intact.,Disable UI Mods · Ctrl+Shift+F12,停用 UI 模組・Ctrl + Shift + F12
+ui.mods.recovery_hint,Protected local UI-mod recovery button. UI means user interface; mods are player modifications. The shortcut disables all mod UI locally and leaves source/data intact.,Disable UI Mods (Ctrl+Shift+F12),停用 UI 模組（Ctrl + Shift + F12）
 ui.authoring.built_in_styles,Player UI editor: a style-only skin for the game menus. Use Style installs the current skin locally; it does not replace menu layouts or re-enable disabled mods.,Built-In UI Styles,內建 UI 樣式
 ui.authoring.use_style,Player UI editor: a style-only skin for the game menus. Use Style installs the current skin locally; it does not replace menu layouts or re-enable disabled mods.,Use Style,使用樣式
 ui.authoring.data,"Custom UI visual editor tab for declaring values, actions and collections.",Data,資料
@@ -3484,8 +3484,8 @@ ui.authoring.copy_lua,Copies an ordinary Lua starter script for review/merging; 
 ui.authoring.player_theme,"UI Builder theme selection: inherit the local player theme, rather than embed an override.",Player theme,玩家主題
 ui.authoring.theme_override_help,UI Builder custom theme snapshot affects this document only; per-element styles still override it.,This theme override affects only this UI. Individual element overrides take precedence.,此主題覆寫僅影響這個 UI。個別元素的覆寫優先。
 ui.authoring.restore_recovered_styles,Restore a previous standalone style draft archived before showing the selected player theme.,Restore recovered styles,還原已復原的樣式
-ui.authoring.theme_styles_help,Theme visual style editor instruction. Styles share theme saving and history.,"Styles are part of this theme. Use the theme’s Save, Undo and Reset controls.",樣式屬於此主題的一部分。請使用主題的儲存、復原與重設控制。
-ui.authoring.inherit_player_theme,Custom UI appearance inherits player theme unless overridden.,Inherits the player’s theme. Override only the colors you want to change.,繼承玩家的主題。只需覆寫您想變更的顏色。
+ui.authoring.theme_styles_help,Theme visual style editor instruction. Styles share theme saving and history.,"Styles are part of this theme. Use the theme's Save, Undo and Reset controls.",樣式屬於此主題的一部分。請使用主題的「儲存」、「復原」與「重設」控制。
+ui.authoring.inherit_player_theme,Custom UI appearance inherits player theme unless overridden.,Inherits the player's theme. Override only the colors you want to change.,繼承玩家的主題。只需覆寫您想變更的顏色。
 ui.authoring.all_menus,Visual theme style selector applies to every native menu.,All Menus,所有選單
 ui.authoring.menu_scope,Visual theme style selector limits a rule to a native menu.,Menu Scope,選單範圍
 ui.authoring.all_variants,Visual theme style selector applies to all appearances of a control.,All Variants,所有變體
@@ -3517,7 +3517,7 @@ ui.authoring.rotation_z,Visual UI style inspector: rotation z (a turn within the
 ui.authoring.offset_z,Visual UI style inspector: offset z (depth towards the viewer). Applies to a control or named part; no gameplay action.,Position Z,位置 Z
 ui.authoring.shadow_x,Visual UI style inspector: shadow x. Applies to a control or named part; no gameplay action.,Text Shadow X,文字陰影 X
 ui.authoring.shadow_y,Visual UI style inspector: shadow y. Applies to a control or named part; no gameplay action.,Text Shadow Y,文字陰影 Y
-ui.authoring.shadow_color,Visual UI style inspector: shadow color. Applies to a control or named part; no gameplay action.,Text Shadow · Color,文字陰影・顏色
+ui.authoring.shadow_color,Visual UI style inspector: shadow color. Applies to a control or named part; no gameplay action.,Text Shadow Color,文字陰影顏色
 ui.authoring.background_image,"Visual UI style inspector: Background Image. Image background sizing, tiling, color multiplication or percentage positioning.",Background Image,背景圖片
 ui.authoring.image_size,"Visual UI style inspector: Image Size. Image background sizing, tiling, color multiplication or percentage positioning.",Image Size,圖片大小
 ui.authoring.image_repeat,"Visual UI style inspector: Image Repeat. Image background sizing, tiling, color multiplication or percentage positioning.",Image Repeat,圖片重複
@@ -3538,18 +3538,18 @@ ui.authoring.add_width_range,Responsive inspector icon tooltip. Add an editable 
 ui.authoring.width_range_help,Responsive inspector preview button tooltip. Resize the preview canvas into the selected width interval without changing the document.,Preview this width range,預覽此寬度範圍
 ui.authoring.effect_shadow_x,"Theme Styles and UI Builder Effects inspector label for shadow x. Applies to the entire control and descendants; drop shadow follows their silhouette, unlike text-only shadow. X/Y are pixel offsets; blur is pixel radius; hue is degrees; other numeric filters use a factor.",Drop Shadow X,投影 X
 ui.authoring.effect_shadow_y,"Theme Styles and UI Builder Effects inspector label for shadow y. Applies to the entire control and descendants; drop shadow follows their silhouette, unlike text-only shadow. X/Y are pixel offsets; blur is pixel radius; hue is degrees; other numeric filters use a factor.",Drop Shadow Y,投影 Y
-ui.authoring.effect_shadow_blur,"Theme Styles and UI Builder Effects inspector label for shadow blur. Applies to the entire control and descendants; drop shadow follows their silhouette, unlike text-only shadow. X/Y are pixel offsets; blur is pixel radius; hue is degrees; other numeric filters use a factor.",Drop Shadow · Blur,投影・模糊
-ui.authoring.effect_shadow_color,"Theme Styles and UI Builder Effects inspector label for shadow color. Applies to the entire control and descendants; drop shadow follows their silhouette, unlike text-only shadow. X/Y are pixel offsets; blur is pixel radius; hue is degrees; other numeric filters use a factor.",Drop Shadow · Color,投影・顏色
+ui.authoring.effect_shadow_blur,"Theme Styles and UI Builder Effects inspector label for shadow blur. Applies to the entire control and descendants; drop shadow follows their silhouette, unlike text-only shadow. X/Y are pixel offsets; blur is pixel radius; hue is degrees; other numeric filters use a factor.",Drop Shadow Blur,投影模糊
+ui.authoring.effect_shadow_color,"Theme Styles and UI Builder Effects inspector label for shadow color. Applies to the entire control and descendants; drop shadow follows their silhouette, unlike text-only shadow. X/Y are pixel offsets; blur is pixel radius; hue is degrees; other numeric filters use a factor.",Drop Shadow Color,投影顏色
 ui.authoring.transition_time,"Visual UI style inspector label. Seconds over which later changes to this control's own styles animate at runtime; 0 changes instantly. A duration, not a clock time.",Transition Time,轉場時間
 ui.authoring.pointer_events,"UI Builder inspector foldout holding the optional Lua callbacks for pointer enter, exit, press and release on a control. Pointer means mouse cursor or touch.",Pointer Events,指標事件
-ui.authoring.convert_xml,Legacy XML editor button: build a new unsaved Visual UI document from the current XML. The XML itself is not changed. Uses the Visual UI and Legacy XML tab names.,Convert to Visual UI,轉換為視覺化 UI
+ui.authoring.convert_xml,XML UI editor button that creates an unsaved Visual UI design without changing the original XML.,Convert to Visual UI,轉換為視覺化 UI
 ui.authoring.convert_xml_result,"Notice after converting Legacy XML to a Visual UI document. {0} is the number of controls created; {1} is a comma-separated list of XML element or attribute names that were left out, or the word for none. Keep (player, event) untranslated: it is Lua code.","Converted {0} controls. Screen position and shared defaults were not carried over. Lua callbacks now receive (player, event). Not converted: {1}","已轉換 {0} 個控制項。螢幕位置與共用預設值未被帶入。Lua 回呼函式現在會接收 (player, event)。未轉換：{1}"
 ui.authoring.visible_to,"UI Builder control property: the player colors that can see this control, typed as color names such as Red, Blue. Empty means everyone.",Visible To,可見對象
 ui.authoring.keep_value,"UI Builder checkbox on a checkbox, text field, number, slider or dropdown control. On (the default): when a player changes the control, its new value is shown to every player and saved with the game, without a script. Off: the script decides the value. Value means the control's current setting, not a price.",Keep Value,保留數值
 ui.authoring.event_click,"UI Builder label for a button's click event, beside the field naming the Lua function it calls. The event, not an instruction to the reader.",Click,點擊
 ui.authoring.overridden,"Visual style inspector status: this property has an explicit override at the selected scope, part and state.",Overridden,已覆寫
 ui.authoring.data_steps,"UI Builder Data panel guidance describing how declared values and actions connect to controls. Data Binding, Action and Properties refer to editor controls.","Declare values and actions here, then select a control and connect it with Data Binding or Action in Properties.",請在此宣告數值與動作，然後選擇一個控制項，並在「屬性」中以「資料繫結」或「動作」連接它。
-ui.authoring.lua_steps,"UI Builder guidance: copy generated Lua into the selected Global or object owner in Scripting, then run that script. Applying UI alone does not install Lua.","Copy the Lua starter into the selected owner’s script in the Script window, then run the script. Applying UI alone does not connect Lua.",將 Lua 起始範本複製到腳本視窗中所選擁有者的腳本，然後執行腳本。僅套用 UI 並不會連接 Lua。
+ui.authoring.lua_steps,"UI Builder guidance: copy generated Lua into the selected Global or object owner in Scripting, then run that script. Applying UI alone does not install Lua.","Copy the Lua starter into the selected owner's script in the Script window, then run the script. Applying UI alone does not connect Lua.",將 Lua 起始範本複製到「腳本」視窗中所選擁有者的腳本，然後執行腳本。僅套用 UI 並不會連接 Lua。
 ui.authoring.all_ui,Shared base appearance applying to every public UI role; more specific overrides win.,All UI,所有 UI
 ui.authoring.lua_action,UI Builder inspector section and field label: the name of the Lua function in the UI owner’s script that a control event calls.,Lua Callback,Lua 回呼函式
 ui.authoring.action_binding,UI Builder action descriptor: choose Lua callback or an existing game action.,Action binding,動作繫結
@@ -3573,7 +3573,7 @@ ui.authoring.preview_native_browse,Styles editor preview: short label or guidanc
 ui.authoring.preview_context,Styles editor preview: short label or guidance for safe menu preview and element styling; does not execute game actions.,Open this menu with a valid game or object to preview it.,請以有效的遊戲或物件開啟此選單以進行預覽。
 ui.authoring.preview_unavailable,Styles editor preview: short label or guidance for safe menu preview and element styling; does not execute game actions.,Use Pick From Game to inspect this menu.,使用「從遊戲中選取」來檢查此選單。
 ui.authoring.select_parent,"Styles preview button: selects the enclosing layout group, allowing an author to style or move the group instead of one control.",Select Parent,選取父層
-ui.authoring.choose_world,UI Builder target button: opens the existing World object browser to select the object that will own this UI.,Choose in World…,在世界中選擇…
+ui.authoring.choose_world,UI Builder target button: opens the existing World object browser to select the object that will own this UI.,Choose in World...,在世界中選擇…
 ui.authoring.no_attachment,UI Builder attachment status: the selected object or Global target currently has no authored UI.,No UI attached.,未附加任何 UI。
 ui.authoring.attached,UI Builder attachment status and instruction: draft edits are local until the Update UI button is clicked.,UI attached. Apply draft changes with Update UI.,已附加 UI。請使用「更新 UI」套用草稿的變更。
 ui.authoring.edit_attached,UI Builder button: opens a copy of the UI currently attached to the target as the editable draft.,Edit Attached UI,編輯已附加的 UI
@@ -3591,10 +3591,10 @@ ui.authoring.edit_scripting,Object and Global action opening the existing owner 
 ui.authoring.add_ui,Object and Global action opening UI Builder when no UI is attached. UI means user interface. Use natural local grammar for an action followed by its target.,Add UI,新增 UI
 ui.authoring.edit_ui,Object and Global action opening attached visual UI or legacy XML in UI Builder. Use natural local grammar for an action followed by its target.,Edit UI,編輯 UI
 ui.authoring.advanced_style_editor,Theme Editor header button opening the full-screen visual style workspace.,Advanced Style Editor,進階樣式編輯器
-ui.authoring.custom_ui,"UI Builder workspace tab for visually authored UI documents, alongside Legacy XML. Visual describes the editor, not a theme.",Visual UI,視覺化 UI
-ui.authoring.legacy_xml,UI Builder tab for the original XML UI format; legacy means the older supported format.,Legacy XML,舊版 XML
+ui.authoring.custom_ui,"UI Builder tab for visually authored documents alongside XML UI. Visual describes the editor, not a theme.",Visual UI,視覺化 UI
+ui.authoring.legacy_xml,Default UI Builder tab for editing XML user interfaces. Keep XML as the format name.,XML UI,XML UI
 ui.authoring.apply_xml,Legacy XML editor action publishing the current XML buffer to the selected owner without running Lua.,Apply XML,套用 XML
-ui.authoring.legacy_help,Status below side-by-side legacy XML source and preview. Explicit apply updates only this owner UI.,Preview never runs Lua. Apply XML updates this owner’s UI.,預覽絕不會執行 Lua。套用 XML 會更新此擁有者的 UI。
+ui.authoring.legacy_help,Status below side-by-side legacy XML source and preview. Explicit apply updates only this owner UI.,Preview never runs Lua. Apply XML updates this owner's UI.,預覽絕不會執行 Lua。套用 XML 會更新此擁有者的 UI。
 ui.authoring.place_object,UI attachment placement button: opens a local interactive preview on the selected object.,Position on Object,在物件上的位置
 ui.authoring.place_plane,"Placement toggle: move freely on the plane at the existing 3D position, instead of snapping to the object surface.",3D Plane,3D 平面
 ui.authoring.place_help,Interactive object UI placement instruction; changes stay local until Attach or Update in Builder.,Click or drag to place. Scroll to rotate. Escape cancels.,點擊或拖曳以放置。滾動以旋轉。按 Escape 取消。
@@ -3614,7 +3614,7 @@ ui.authoring.style_workflow,"Style Editor workflow guidance: first select a them
 ui.settings.interface.main_menu_background,Theme Editor section for choosing main-menu scenery saved and shared with the theme.,Main menu background,主選單背景
 ui.settings.interface.background_help,Theme Editor background help. The scenery is saved/shared with the theme. Saved camera slot 0 determines the main-menu viewpoint (position and rotation); colors come from Custom Background.,Saved and shared with this theme. Saved camera 0 sets the main-menu view. Set its colors in Objects > Backgrounds > Custom.,已儲存並與此主題共用。已儲存的視角 0 會設定主選單的畫面。請在「物件 > 背景 > 自訂」中設定其顏色。
 ui.settings.interface.custom_save,Main-menu scenery dropdown option for the player-selected save. Its filename follows separately.,Custom save,自訂存檔
-ui.settings.interface.choose_background_save,Button and file-dialog title for choosing a JSON save as main-menu scenery.,Choose save…,選擇存檔…
+ui.settings.interface.choose_background_save,Button and file-dialog title for choosing a JSON save as main-menu scenery.,Choose Save...,選擇存檔…
 ui.settings.interface.use_current_background,Button to copy the currently hosted game and current camera into the local main-menu background.,Use current game,使用目前的遊戲
 ui.settings.interface.background_failed,Failure dialog after an invalid or unreadable background save; instructs the player to save camera slot 0.,Could not use this save. Save camera 0 and try again.,無法使用此存檔。請儲存視角 0 後再試一次。
 ui.settings.interface.capture_background_help,Tooltip for capturing main-menu scenery. Requires a hosted game; captures scene and current camera without changing save slots.,Requires a hosted game. Copies the scene and current camera.,需要已建立的遊戲。會複製場景與目前的視角。
@@ -3624,12 +3624,12 @@ ui.authoring.show_on_table,Builder toggle to display the mounted UI on the local
 ui.authoring.next_round,Round tracker button advances the shared round number.,Next Round,下一回合
 ui.authoring.object_action_global,Explains disabled Global screen publication for documents declaring object game actions.,"This UI uses object actions. Choose an object, or change those actions to Lua callbacks before attaching to Global.",此 UI 使用物件動作。請選擇一個物件，或在附加到全域之前，將這些動作改為 Lua 回呼函式。
 ui.authoring.attach_screen,Primary action publishing the draft to Global screen UI.,Attach to Screen,附加到螢幕
-ui.authoring.new_binding,Create a typed field and bind the selected control in one operation. The dialog asks for its Lua identifier.,New Data Binding…,新增資料繫結…
+ui.authoring.new_binding,Create a typed field and bind the selected control in one operation. The dialog asks for its Lua identifier.,New Data Binding...,新增資料繫結…
 ui.authoring.new_action,"Prompt asking for a new Lua action identifier, used as input.id in onUIInput.",New Lua Action,新增 Lua 動作
 ui.authoring.lua_bindings,Inspector foldout containing Lua integration help and generated script export.,Lua Bindings,Lua 繫結
 ui.authoring.window_tabs,Window property: each direct Section in the Content slot becomes a local navigation tab. Search includes all tabs.,Tabs from Sections,依區段建立分頁
 ui.authoring.root_placement_help,UI Builder root inspector: attachment positions the whole UI; canvas editing arranges its children.,Position the whole UI with Attach UI. Drag elements here to arrange its contents.,請使用「附加 UI」來定位整個 UI。將元素拖曳到這裡可排列其內容。
-ui.authoring.recovered_styles_notice,Style Editor recovery notice. Restore applies an autosaved style draft to the current theme; Theme Undo reverses it.,An autosaved style draft is available. Restoring replaces this theme’s styles; Undo brings them back.,有一份自動儲存的樣式草稿可用。還原會取代此主題的樣式；復原可將它們找回來。
+ui.authoring.recovered_styles_notice,Style Editor recovery notice. Restore applies an autosaved style draft to the current theme; Theme Undo reverses it.,An autosaved style draft is available. Restoring replaces this theme's styles; Undo brings them back.,有一份自動儲存的樣式草稿可用。還原會取代此主題的樣式；復原可將它們找回來。
 ui.authoring.keep_current_styles,Dismiss the recovered-style notice while keeping the current theme unchanged; the archived backup stays on disk.,Keep Current Styles,保留目前的樣式
 ui.settings.theme_editor.legacy_ui.label,Local preference in Theme Editor; applies the player theme only to unstyled legacy XML and Lua controls.,Theme Legacy UI,為舊版 UI 套用主題
 ui.settings.theme_editor.legacy_ui.tooltip,Tooltip for the local legacy UI theme preference. Authored appearance remains authoritative.,Use your theme for unstyled XML UI and Lua controls. Custom styling stays unchanged. Turn off to restore the original appearance.,將您的主題套用於未設定樣式的 XML UI 與 Lua 控制項。自訂樣式維持不變。關閉可還原原始外觀。
@@ -3659,7 +3659,7 @@ ui.creator.too_many,Object Creator batch file limit shown beside the input and a
 ui.creator.upload_timeout,Object Creator validation or operation status: The upload timed out. Try again. This message appears inline after an unsuccessful operation; keep format names and numeric limits intact.,The upload timed out. Try again.,上傳逾時，請再試一次。
 ui.creator.step.review,Object Creator: Review your objects Uses the shared table placement controls and a private draft editor.,Review Your Objects,檢視您的物件
 ui.creator.make_more,Action on the object creation completion card. Reopens the inline creator to make another batch using the current setup.,Create More,建立更多
-ui.creator.creating,Progress status while the inline object creator places the configured objects on the table.,Creating objects…,正在建立物件…
+ui.creator.creating,Progress status while the inline object creator places the configured objects on the table.,Creating objects...,正在建立物件…
 ui.creator.done_help,Object creator inline editor tooltip on Create More. Keeps the current editor and settings so the player can create another batch.,Your objects are on the table. Create another batch with the current settings.,您的物件已在桌上。可以用目前的設定再建立另一批。
 ui.creator.fronts_help,Custom card primary-image help. Single-card creation is the default; optional multiple-image creation uses one front image per card and a supporting shared back.,"Choose a front image and a back image. To create several cards, add one front image per card.",請選擇正面圖片與背面圖片。若要建立多張卡牌，請為每張卡牌各新增一張正面圖片。
 ui.creator.review_help,Object Creator: Continue to choose where to place your objects. Uses the shared table placement controls and a private draft editor.,Continue to choose where to place your objects.,繼續以選擇放置物件的位置。
@@ -3696,8 +3696,8 @@ ui.creator.files.model,Custom Object creation first-step heading; selects one so
 ui.creator.files.pdfs,PDF object creation first-step heading; supports multiple PDF files.,Add Your PDFs,新增您的 PDF
 ui.creator.files.bundles,AssetBundle object creation first-step heading. AssetBundle is a Unity file format.,Add Your AssetBundles,新增您的 AssetBundle
 ui.creator.apply_changes,Existing Custom Object editor primary action. Commits the local draft to the selected existing object.,Apply Changes,套用變更
-ui.creator.completed,Nonmodal creation result. Argument {0} is a localized count summary such as Decks: 1 · Cards: 24.,Created: {0},已建立：{0}
-ui.creator.output.decks,Creation count summary shown beside the preview and after placement. {0} is deck count; {1} is total contained card count.,Decks: {0} · Cards: {1},牌堆：{0}・卡牌：{1}
+ui.creator.completed,Nonmodal creation result. Argument {0} is a localized count summary from ui.creator.output.decks or ui.creator.output.objects.,Created: {0},已建立：{0}
+ui.creator.output.decks,Creation count summary shown beside the preview and after placement. {0} is deck count; {1} is total contained card count.,"Decks: {0}, Cards: {1}",牌堆：{0}，卡牌：{1}
 ui.creator.preview_select,Bulk preview selector tooltip. Selection changes only the preview; settings apply to every item in the batch.,Choose an item to preview. Settings apply to the whole batch.,請選擇要預覽的項目。設定會套用於整批。
 ui.creator.dice_template_help,"Dice import guidance shown beside the shipped texture template. The player exports the selected dice layout, edits it, and imports the finished image.","Choose the dice type, save its template, then add your finished artwork.",請選擇骰子類型、儲存其範本，再加入您完成的圖樣。
 ui.creator.save_template,Button to export the original dice texture template as a PNG file using the save-file picker.,Save Template,儲存範本
@@ -3767,7 +3767,7 @@ ui.modding.game_assets.loaded.help,"Assets loaded tab explanation; also the tool
 ui.common.progress.cancelled.status,"Status after an operation such as a Cloud upload is canceled. This is a result, not the Cancel button.",Canceled,已取消
 ui.modding.cloud_files.upload_all.tooltip,Short hover/focus help for Cloud Upload All. Uploads custom assets used by the current game to Steam Cloud and replaces their links in that game. Folder selection and confirmation follow.,Upload this game's custom assets to Steam Cloud and update their links.,將此遊戲的自訂資產上傳到 Steam 雲端並更新其連結。
 ui.common.files.export.action,Button that exports something to a file (the Script window's Export Macro dialog: copies the recorded macro to macros.lua).,Export,匯出
-ui.modding.game_assets.failure.certificate,Assets failure inspector explanation for certificate verification errors. Keep the original diagnostic below this explanation; never suggest bypassing certificate validation.,The server’s security certificate could not be verified. Ask the host or mod author to repair the asset URL.,無法驗證伺服器的安全性憑證。請洽房主或模組作者修復資產網址。
+ui.modding.game_assets.failure.certificate,Assets failure inspector explanation for certificate verification errors. Keep the original diagnostic below this explanation; never suggest bypassing certificate validation.,The server's security certificate could not be verified. Ask the host or mod author to repair the asset URL.,無法驗證伺服器的安全性憑證。請洽房主或模組作者修復資產網址。
 ui.modding.game_assets.failure.web_page,"Assets failure inspector: a downloaded image URL returned HTML such as a hosting viewer, expired link or error page. A direct file URL is needed. No placeholders.",The URL returned a web page instead of an asset. Use a direct file URL.,此網址回傳的是網頁，而非資產。請使用直接的檔案網址。
 ui.authoring.make_shared,Theme Styles section action: move this control's authored section values to the shared All UI style in one undoable edit.,Make Shared,設為共用
 ui.authoring.shared_help,"Theme Styles shared inspector guidance: shared values apply throughout native UI, with narrower customizations retaining priority.",Changes here apply across the UI. Component and menu customizations take priority.,此處的變更會套用於整個 UI。元件與選單的自訂設定優先。
@@ -3794,7 +3794,7 @@ ui.authoring.link.linked,Theme Styles linked controls. Shared linked setting or 
 ui.authoring.link.fixed,Theme Styles linked controls. Explicit local value unaffected by theme controls.,Fixed Override,固定覆寫
 ui.authoring.link.surfaces,Theme Styles linked controls. Shared surfaces setting or editor navigation.,All Surfaces,所有表面
 ui.authoring.link.help,Theme Styles linked controls. Guidance for global controls; detailed fixed style overrides retain priority.,Adjust shared styles while keeping their differences. Fixed overrides stay unchanged.,調整共用樣式，同時保留它們之間的差異。固定覆寫維持不變。
-ui.authoring.link.result,"Theme Styles linked controls. Computed linked property. {0} is the base after shared controls, {1} the local offset, {2} the final value.",Base {0} · Adjustment {1} · Result {2},基準 {0}・調整 {1}・結果 {2}
+ui.authoring.link.result,"Theme Styles linked controls. Computed linked property. {0} is the base after shared controls, {1} the local offset, {2} the final value.",Base {0} | Adjustment {1} | Result {2},基準 {0} | 調整 {1} | 結果 {2}
 ui.authoring.link.border,Theme Styles linked controls. Shared border setting or editor navigation.,Border Width,邊框寬度
 ui.authoring.link.contrast,"Whole UI percentage-slider label adjusting ordinary interface text contrast against its background. Refers to readability of text, not hover or pressed-state contrast.",Text Contrast,文字對比度
 ui.authoring.link.opacity,Theme Styles linked controls. Shared opacity setting or editor navigation.,Opacity,不透明度
@@ -3819,7 +3819,7 @@ ui.authoring.link.heading_colour,"Whole UI colour field label for the text of se
 ui.authoring.link.divider_width,Whole UI field label for the thickness of shared separator lines between interface sections and rows. Independent of control outlines; not the length of a divider.,Divider Thickness,分隔線粗細
 ui.authoring.link.divider_colour,"Whole UI colour field label for shared separator lines between interface sections and rows. Divider means a visual line, not an arithmetic operation.",Divider Colour,分隔線顏色
 ui.authoring.link.sections,Whole UI foldout heading grouping appearance controls for section headings and separator lines. Short section title.,Headings & Dividers,標題與分隔線
-ui.authoring.link.interaction_help,"Whole UI hover/press-strength help text. Fill means the background colour of an interactive control. 100% preserves normal theme feedback, 0% removes the fill change; keyboard focus and selected-state cues remain visible. Preserve both percentages.",Changes hover and pressed fills. 100% keeps the theme’s normal feedback; 0% removes the fill change. Focus and selection stay visible.,變更游標停留與按下時的填色。100% 保留主題的一般回饋；0% 則移除填色變化。焦點與選取狀態仍會保持可見。
+ui.authoring.link.interaction_help,"Whole UI hover/press-strength help text. Fill means the background colour of an interactive control. 100% preserves normal theme feedback, 0% removes the fill change; keyboard focus and selected-state cues remain visible. Preserve both percentages.",Changes hover and pressed fills. 100% keeps the theme's normal feedback; 0% removes the fill change. Focus and selection stay visible.,變更游標停留與按下時的填色。100% 保留主題的一般回饋；0% 則移除填色變化。焦點與選取狀態仍會保持可見。
 ui.authoring.preview_content,"Dropdown label choosing which menu or component gallery is displayed in the center of Theme Styles. Changes preview content, not the scope of the style being edited.",Preview Content,預覽內容
 ui.authoring.component_gallery,Theme Styles preview-content dropdown option displaying a gallery of sample UI controls. Separate from the Components navigation list used to select what to style.,Component Gallery,元件範例庫
 ui.custom.object.add_material,World material button: add a new editable material slot.,Add Material,新增材質
@@ -3916,7 +3916,7 @@ ui.custom.object.offset_x_help,Custom Object material texture offset X help. Uni
 ui.custom.object.particle_rate_help,Custom Object particle emission rate field help; units are particles per second.,Number of particles emitted per second.,每秒發射的粒子數量。
 ui.custom.object.particle_lifetime_help,Custom Object particle lifetime field help; seconds from emission until the particle expires.,How many seconds each particle remains visible.,每個粒子保持可見的秒數。
 ui.custom.object.particle_limit_help,"Custom Object particle limit field help. Limits live particles at one time, not total particles emitted over the effect lifetime.",Maximum number of particles alive at once.,同時存在的粒子數量上限。
-ui.custom.object.shader_help,Custom Object material shader choice help. Imported retains source rendering; other options switch to supported built-in material modes.,Choose how the surface is rendered. Imported keeps the model’s original shader.,選擇表面的算繪方式。「已匯入」會保留模型原本的著色器。
+ui.custom.object.shader_help,Custom Object material shader choice help. Imported retains source rendering; other options switch to supported built-in material modes.,Choose how the surface is rendered. Imported keeps the model's original shader.,選擇表面的算繪方式。「已匯入」會保留模型原本的著色器。
 ui.custom.object.animations_help,Custom Object imported animation selector help. Selects an existing source clip for trigger/speed/loop settings and local preview; does not author a new animation.,Choose an animation imported from the model to configure and preview.,選擇一個從模型匯入的動畫來設定與預覽。
 ui.custom.object.show_bones_help,Custom Object hierarchy Show Bones toggle help. Reveals imported skeletal joints that drive skinned meshes; they remain in the model when hidden from this list.,Show skeletal joints in the hierarchy. They control animated meshes.,在階層中顯示骨骼關節。它們用於控制帶有動畫的網格。
 ui.custom.object.materials_help,Custom Object material editor selector help. Selects which material to edit; a material can be shared by multiple mesh slots or parts.,Choose a material to edit. Changes affect every part using it.,選擇要編輯的材質。變更會影響所有使用它的部件。
@@ -3927,15 +3927,15 @@ ui.custom.object.visible_help,Custom Object node Visible toggle help. Rendering 
 ui.custom.object.position_help,Custom Object node Position field help. UI converts model coordinates to inches; position remains relative to the containing parent.,"Position relative to the parent, in inches.",相對於父層的位置，單位為英吋。
 ui.custom.object.rotation_help,Custom Object node Rotation field help. Euler rotation relative to the parent; values are degrees.,"Rotation relative to the parent, in degrees.",相對於父層的旋轉，單位為度。
 ui.custom.object.scale_help,"Custom Object node Scale field help. Per-axis local scale multiplier relative to the parent, not an absolute size in inches.",Size multiplier relative to the parent on each axis.,相對於父層，在各軸向上的大小倍率。
-ui.custom.object.collider_size_help,"Custom Object box Size, sphere Radius, and capsule Radius/Height fields. Defines the local physics shape before the hierarchy transform scale.",Physics shape size before this part’s scale is applied.,套用此部件縮放之前的物理形狀大小。
+ui.custom.object.collider_size_help,"Custom Object box Size, sphere Radius, and capsule Radius/Height fields. Defines the local physics shape before the hierarchy transform scale.",Physics shape size before this part's scale is applied.,套用此部件縮放之前的物理形狀大小。
 ui.custom.object.intensity_help,"Custom Object point light Intensity field help. Controls brightness, not physical object mass or material roughness.",Brightness of this point light.,此點光源的亮度。
 ui.custom.object.range_help,Custom Object light/audio Range field help. Unity world distance is inches; controls light range or spatial-audio maximum distance.,"Light or sound range, in inches.",光線或聲音的範圍，單位為英吋。
 ui.custom.object.volume_help,Custom Object spatial audio Volume field help. Unitless gain from zero silent to one full volume; does not affect global audio settings.,Sound volume from 0 (silent) to 1 (full volume).,音量，從 0（靜音）到 1（最大音量）。
-ui.custom.object.particle_speed_help,Custom Object particle Speed field help. Start speed is local units per second with hierarchy scaling applied; not animation playback multiplier.,"Initial particle speed in local units per second, affected by this part’s scale.",粒子的初始速度，單位為每秒本地單位，會受此部件的縮放影響。
+ui.custom.object.particle_speed_help,Custom Object particle Speed field help. Start speed is local units per second with hierarchy scaling applied; not animation playback multiplier.,"Initial particle speed in local units per second, affected by this part's scale.",粒子的初始速度，單位為每秒本地單位，會受此部件的縮放影響。
 ui.custom.object.animation_speed_help,"Custom Object animation Speed field help. Playback multiplier: 1 original speed, 2 twice as fast.",Playback speed multiplier. 1 is normal speed; 2 is twice as fast.,播放速度倍率。1 為正常速度；2 為兩倍速。
 ui.custom.object.loop_help,Custom Object animation/audio/particle Loop toggle help. Repeats playback/emission until stopped; does not create new object copies.,Repeat playback until stopped.,重複播放直到停止。
 ui.custom.object.metallic_help,Custom Object material Metallic field help. Unitless surface parameter from nonmetal zero to metal one; not physical mass or sound material.,Metallic surface response from 0 (nonmetal) to 1 (metal).,金屬表面反應，從 0（非金屬）到 1（金屬）。
-ui.custom.object.material_slot_help,Custom Object node material-slot dropdown help. Assigns a saved material to one mesh/submesh slot of the selected part; distinct from choosing which material to edit.,Material used by this part’s mesh slot.,此部件的網格插槽所使用的材質。
+ui.custom.object.material_slot_help,Custom Object node material-slot dropdown help. Assigns a saved material to one mesh/submesh slot of the selected part; distinct from choosing which material to edit.,Material used by this part's mesh slot.,此部件的網格插槽所使用的材質。
 ui.custom.object.color_help,"Custom object editor contextual hover/focus help. Color applied to this part or material. For transparent materials, alpha controls opacity.","Color applied to this part or material. For transparent materials, alpha controls opacity.",套用於此部件或材質的顏色。對於透明材質，Alpha 控制不透明度。
 ui.custom.object.hierarchy_help,Custom object editor contextual hover/focus help. Select a part to edit it. Drag parts to reorder them or move them under a different parent.,Select a part to edit it. Drag parts to reorder them or move them under a different parent.,選擇一個部件即可編輯。拖曳部件可重新排序，或移到其他父層之下。
 ui.custom.object.add_node_help,"Custom object editor contextual hover/focus help. Add a part or component under the selected part, or at the object root when nothing is selected.","Add a part or component under the selected part, or at the object root when nothing is selected.",在所選部件之下新增部件或元件；若未選取任何項目，則新增到物件根部。
@@ -3967,7 +3967,7 @@ ui.hierarchy.add_selected,Hierarchy editor action or object label: Add Selected 
 ui.hierarchy.on_table,Parent picker option indicating that the object is independent on the tabletop.,On Table,桌面上
 ui.hierarchy.unparent,Action detaching a whole tabletop object from its parent; the object is preserved.,Unparent,解除附加
 ui.hierarchy.detached_help,Status for an independent output pending Apply; no live object has been detached yet.,This object becomes independent when you apply the changes.,套用變更後，此物件會變為獨立物件。
-ui.hierarchy.child_help,Inspector explanation of dummy attachment behavior: shared physics and inactive independent gameplay.,Attached parts share the root’s physics. Their own scripts and controls stay inactive until detached.,已附加的部件共用根物件的物理特性。它們自己的腳本與控制在分離之前不會啟用。
+ui.hierarchy.child_help,Inspector explanation of dummy attachment behavior: shared physics and inactive independent gameplay.,Attached parts share the root's physics. Their own scripts and controls stay inactive until detached.,已附加的部件共用根物件的物理特性。它們自己的腳本與控制在分離之前不會啟用。
 ui.hierarchy.root_help,Root inspector explanation. World distances use inches.,The root controls physics and gameplay. Positions use inches.,根物件控制物理與遊戲玩法。位置單位為英吋。
 ui.hierarchy.model_parts,Opens the existing Custom Object model-parts editor inside the hierarchy draft.,Edit Model Parts,編輯模型部件
 ui.hierarchy.scale_error,Reparent rejected because the resulting transform would require shear under non-uniform scaling.,These scales would distort the object. Use uniform parent scale before reparenting.,這些縮放比例會使物件變形。重新指定父層前，請使用等比例的父層縮放。
@@ -4015,7 +4015,7 @@ ui.custom.object.geometry,Unified Custom Object geometry authoring. Geometry,Geo
 ui.custom.object.geometry_shape,Unified Custom Object geometry authoring. Built-in Shape,Built-in Shape,內建形狀
 ui.custom.object.geometry_file,Unified Custom Object geometry authoring. Imported Model,Imported Model,匯入的模型
 ui.custom.object.geometry_help,"Unified Custom Object geometry authoring. Choose a built-in shape, import a model, or choose None to group children. Objects without geometry need a collider.","Choose a built-in shape, import a model, or choose None to group children. Objects without geometry need a collider.",選擇內建形狀、匯入模型，或選擇「無」以將子層群組起來。沒有幾何的物件需要有碰撞體。
-ui.custom.object.original_model,Unified Custom Object geometry authoring. Original Model…,Original Model…,原始模型…
+ui.custom.object.original_model,Unified Custom Object geometry authoring. Original Model...,Original Model...,原始模型…
 ui.custom.object.original_model_help,"Unified Custom Object geometry authoring. Open the original OBJ/RAWM creator for model bags, dice, stacks, and original material settings. Choose this before editing the hierarchy.","Open the original OBJ/RAWM creator for model bags, dice, stacks, and original material settings. Choose this before editing the hierarchy.",開啟原始的 OBJ／RAWM 建立器，用於模型袋、骰子、堆疊與原始材質設定。請在編輯階層之前先選擇此項。
 ui.custom.object.geometry_references,Unified Custom Object geometry authoring. Detach objects and remove effect or collider references to model parts before replacing this geometry.,Detach objects and remove effect or collider references to model parts before replacing this geometry.,取代此幾何之前，請先分離物件，並移除對模型部件的特效或碰撞體參照。
 ui.object.behavior.title,"Section heading shared by custom-object creation, existing-object configuration and the hierarchy root inspector. Groups gameplay behavior separately from appearance.",Behavior,行為
@@ -4064,7 +4064,7 @@ ui.players.kick.confirmation,Player menu confirmation. {0} is the player name. K
 ui.players.ban.confirmation,Player menu confirmation. {0} is the player name. Ban removes the player and prevents rejoining this host.,Ban {0}?,要禁止 {0} 加入嗎？
 ui.players.give_host.confirmation,Player menu confirmation. {0} is the recipient player name. Transfers hosting authority to that player.,Give host control to {0}?,要將房主控制權交給 {0} 嗎？
 ui.settings.language.unsubscribe_failed.error,Settings > Language. Error after Steam rejected or failed an unsubscribe. The installed file and selection are preserved.,Could not unsubscribe. Your translation is still installed. Reconnect to Steam and try again.,無法取消訂閱。您的翻譯仍然安裝著。請重新連線到 Steam 後再試一次。
-ui.settings.language.coverage.status,Settings > Language. Validation summary. {0} is usable overrides including legacy matches; {1} is legacy matches; {2} is terms falling back to built-in text; {3} is unknown rows; {4} is rejected values with incompatible placeholders.,Translated: {0} · Legacy: {1} · English fallback: {2} · Unknown keys: {3} · Invalid entries: {4},已翻譯：{0}・舊版：{1}・英文備援：{2}・未知索引鍵：{3}・無效項目：{4}
+ui.settings.language.coverage.status,Settings > Language. Validation summary. {0} is usable overrides including legacy matches; {1} is legacy matches; {2} is terms falling back to built-in text; {3} is unknown rows; {4} is rejected values with incompatible placeholders.,Translated: {0} | Legacy: {1} | English fallback: {2} | Unknown keys: {3} | Invalid entries: {4},已翻譯：{0} | 舊版：{1} | 英文備援：{2} | 未知索引鍵：{3} | 無效項目：{4}
 ui.settings.language.rejected_file.error,Settings > Language. Discovery validation failure. {0} contains the file path and technical parser error. Do not translate the supplied path or details.,Rejected CSV: {0},已拒絕的 CSV：{0}
 ui.settings.language.publish_source.description,"Settings > Language. Translation publisher source label. {0} is the pinned full CSV path; {1} is its language code. File edits are revalidated at submission, even if the active UI language changes.","Source: {0}
 Language: {1}. File edits are reloaded when you upload.","來源：{0}
@@ -4073,7 +4073,7 @@ ui.settings.language.post_upload.description,Settings > Language. After a succes
 ui.settings.language.authoring.description,"Settings > Language instructions for making a local translation and publishing it. Key, Desc, Default, _Title and _Author are literal CSV identifiers. Numbered placeholders must retain their indexes but may move within the translated sentence.","Create a copy and edit its language column in a UTF-8 CSV editor. Keep Key, Desc, Default and numbered placeholders intact. Set _Title and _Author in Desc. Reload to preview, then upload. Missing entries use English.",建立副本，並在 UTF-8 CSV 編輯器中編輯其語言欄。請保持 Key、Desc、Default 與編號佔位符完整。在 Desc 中設定 _Title 與 _Author。重新載入以預覽，然後上傳。缺少的項目會使用英文。
 ui.common.stop.action,"Shared short action label: stop the current media, animation or effect preview. A verb, not a traffic sign; separate from pausing.",Stop,停止
 ui.custom.object.duplicate.action,Custom Object and object hierarchy editors: Duplicate action creates an independent copy of the selected object or material. A verb; no formatting arguments.,Duplicate,複製
-ui.settings.language.author_required.error,"Language page, Create Editable Copy form: shown when the Author field is empty. Ask for the person or team to credit for this translation; not a login or Steam account requirement. No formatting arguments.",Enter the translator’s name.,請輸入翻譯者的名稱。
+ui.settings.language.author_required.error,"Language page, Create Editable Copy form: shown when the Author field is empty. Ask for the person or team to credit for this translation; not a login or Steam account requirement. No formatting arguments.",Enter the translator's name.,請輸入翻譯者的名稱。
 ui.custom.material.numbered_name,"Default editable name of a built-in object material slot in the inline object/material editor. {0} is its one-based slot number. Translate as a name, not an instruction.",Material {0},材質 {0}
 ui.custom.deck.numbered_section,"Custom object properties: section heading when the object uses multiple card-deck texture definitions. {0} is the numeric deck-definition ID, not a card count.",Deck {0},牌堆 {0}
 ui.input.binding.hold_prompt,"Plain-text control-reference tooltip: instruction to keep a control pressed. {0} is a complete binding caption or chord, e.g. Shift + A. Its position can change with grammar.",Hold {0},按住 {0}
@@ -4102,7 +4102,7 @@ ui.authoring.pointer_down,"Visual UI Builder Lua callback event label: the point
 ui.authoring.pointer_up,"Visual UI Builder Lua callback event label: the pointer releases a mouse button over the control. Down/up mean button press/release, not a movement direction.",Pointer Up,指標放開
 ui.assets.title,"Unified Assets window title for current-game dependencies, personal bookmarks and Steam Cloud files. Keep short.",Assets,資產
 ui.assets.game,"Assets tab, source filter and thumbnail tooltip for files referenced by the game currently on the table, including external URLs.",Current Game,目前的遊戲
-ui.assets.import,Assets action to select a local file and upload it to Cloud. Ellipsis indicates a file chooser.,Upload File…,上傳檔案…
+ui.assets.import,Assets action to select a local file and upload it to Cloud. Ellipsis indicates a file chooser.,Upload File...,上傳檔案…
 ui.assets.add_url,Personal Assets Library button to save an asset URL with a name and file type; does not download or copy the asset.,Add URL,新增網址
 ui.assets.save_library,Action to bookmark an existing asset in the personal Library; this does not upload it or change game references.,Save to Library,儲存到資料庫
 ui.assets.library_help,Empty-state help for personal asset bookmarks. Removing a bookmark does not delete the source file.,Save asset links here to reuse them. Removing a link keeps the original file.,在此儲存資產連結以便重複使用。移除連結不會刪除原始檔案。
@@ -4192,7 +4192,7 @@ ui.game_options.permissions.force.tooltip,"Host permission help for the Force to
 ui.tools.spin.label,"Table tool in the Force group; spins a piece in place around the table's vertical axis, like a spinner or top. Short action label.",Spin,甩轉
 ui.tools.spin.help,Spin tool instruction. {0} is the drag input binding. Circling the cursor around the piece sets the spin direction and speed; one full turn is the fastest spin. Releasing spins the piece.,"Drag {0} from a piece and circle around it to wind up a spin, then release to spin it. One full turn gives the fastest spin.",從棋子上拖曳 {0} 並繞著它畫圈來蓄積旋轉，放開即可讓它旋轉。轉滿一整圈可得到最快的旋轉速度。
 ui.tools.flick.angle.label,Flick tool option label for the elevation above the table at which a flicked piece is launched; 0 degrees slides it along the table. Field label.,Launch Angle,發射角度
-ui.tools.flick.angle.tooltip,Tooltip for the Flick tool's launch angle option. A higher angle lobs pieces in an arc; 0 degrees slides them along the table. Nothing previews the flight.,Tilts the flick upward so pieces fly in an arc; 0° slides them along the table.,將彈射向上傾斜，讓棋子以弧線飛出；0° 則讓它們沿著桌面滑行。
+ui.tools.flick.angle.tooltip,Tooltip for the Flick tool's launch angle option. A higher angle lobs pieces in an arc; 0 degrees slides them along the table. Nothing previews the flight.,"Tilts the flick upward so pieces fly in an arc. At 0 degrees, pieces slide along the table.",將彈射向上傾斜，讓棋子以弧線飛出。在 0 度時，棋子會沿著桌面滑行。
 ui.tools.point_snap.label,"Point Snap tool within the Snap group; places a position-only snap point, distinct from Rotation Snap.",Point Snap,點位吸附
 ui.object_menu.physics.collider_number,Physics hierarchy inspector collider selector. Numbered collider label; {0} is a one-based collider number.,Collider {0},碰撞體 {0}
 ui.object_menu.physics.surface_override,Physics hierarchy inspector toggle. Enables explicit friction and bounce settings for the selected collider.,Override Surface,覆寫表面
@@ -4270,13 +4270,13 @@ ui.settings.graphics.benchmark.run,"Short action caption in Graphics settings, i
 ui.settings.graphics.benchmark.results,Window title for results of the 60-second graphics performance test.,Performance Benchmark Results,效能測試結果
 ui.settings.graphics.benchmark.availability,"Disabled-action tooltip; test needs desktop singleplayer, not VR, hotseat or tutorial.",Available in desktop singleplayer.,僅限桌面版單人遊戲可用。
 ui.settings.graphics.benchmark.confirm,Confirmation before replacing the current table. User must save first; frame limits are restored afterward.,"Replace this table with the benchmark scene? Save your game first. After warm-up, the camera orbits for 60 seconds with VSync and the frame limit temporarily disabled.",要以效能測試場景取代這張桌子嗎？請先儲存您的遊戲。暖機後，視角會環繞 60 秒，期間會暫時停用垂直同步與影格率上限。
-ui.settings.graphics.benchmark.loading,Progress status while loading the packaged benchmark save and its assets.,Loading benchmark…,正在載入效能測試…
-ui.settings.graphics.benchmark.warmup,Progress status for five unmeasured seconds before the test.,Warming up…,暖機中…
+ui.settings.graphics.benchmark.loading,Progress status while loading the packaged benchmark save and its assets.,Loading benchmark...,正在載入效能測試…
+ui.settings.graphics.benchmark.warmup,Progress status for five unmeasured seconds before the test.,Warming up...,暖機中…
 ui.settings.graphics.benchmark.running,Capture progress status; {0} is whole elapsed seconds out of 60.,Benchmark: {0} / 60 s,效能測試：{0}／60 秒
 ui.settings.graphics.benchmark.failed,Failure dialog for invalid or interrupted benchmark; no partial results are shown.,Benchmark interrupted or unable to load. Keep the game focused and try again.,效能測試中斷或無法載入。請讓遊戲保持在前景後再試一次。
 ui.settings.graphics.benchmark.average,"Statistical arithmetic average label, used for FPS and frame duration.",Average,平均
 ui.settings.graphics.benchmark.low,FPS statistic for reciprocal average duration of the slowest one percent of measured frames.,1% Low,1% 低值
-ui.settings.graphics.benchmark.summary,"Result summary; {0:N0} measured frame count, {1:0.0} duration in seconds.",{0:N0} frames · {1:0.0} s,{0:N0} 個影格・{1:0.0} 秒
+ui.settings.graphics.benchmark.summary,"Result summary; {0:N0} measured frame count, {1:0.0} duration in seconds.",{0:N0} frames in {1:0.0} s,{0:N0} 個影格，耗時 {1:0.0} 秒
 ui.settings.graphics.benchmark.frame_times,Graph title; elapsed time per rendered frame in milliseconds.,Frame Times (ms),影格時間（毫秒）
 ui.settings.graphics.benchmark.median,Statistical median frame-duration label.,Median,中位數
 ui.settings.graphics.benchmark.hitches,"Counts of frames exceeding three duration thresholds; {0}, {1}, {2} are counts above 33.333, 50 and 100 milliseconds.",Frames over 33.3 / 50 / 100 ms: {0} / {1} / {2},超過 33.3／50／100 毫秒的影格：{0}／{1}／{2}
@@ -4295,7 +4295,7 @@ ui.settings.graphics.benchmark.unavailable,Result value when a platform or build
 ui.settings.graphics.benchmark.diagnostic_build,Result note for measurements inside Unity Editor or a development player.,Editor/development overhead affects these results.,編輯器／開發環境的額外負擔會影響這些結果。
 ui.settings.graphics.benchmark.graph_help,Tooltip explaining chart averages and min/max envelopes in half-second buckets.,Half-second averages; vertical lines show the full range.,每半秒平均值；垂直線代表完整範圍。
 ui.settings.graphics.benchmark.method,Result methodology note. Durations in the formula are milliseconds. Detail values are averages and sampled peaks.,1% low = 1000 / mean time of the slowest 1% of frames. Detail counters are averages; memory peaks are sampled once per second.,1% 低值 = 1000 ÷ 最慢 1% 影格的平均耗時。詳細計數器為平均值；記憶體峰值每秒取樣一次。
-ui.settings.graphics.benchmark.sample_counts,"Counter coverage; {0} CPU main thread, {1} render thread, {2} GPU timing, {3} GC allocation valid sample counts.",Samples — CPU / render / GPU / GC: {0} / {1} / {2} / {3},取樣數 — CPU／算繪／GPU／GC：{0}／{1}／{2}／{3}
+ui.settings.graphics.benchmark.sample_counts,"Counter coverage; {0} CPU main thread, {1} render thread, {2} GPU timing, {3} GC allocation valid sample counts.","Samples: CPU {0}, render {1}, GPU {2}, GC {3}",取樣數：CPU {0}、算繪 {1}、GPU {2}、GC {3}
 ui.settings.graphics.benchmark.gpu_memory,"Results graph title: total current graphics-driver allocated memory estimated by Unity, in MiB. Not total device VRAM or cumulative allocations.",GPU Memory Allocated (Estimated),GPU 記憶體配置量（估計）
 ui.settings.graphics.benchmark.gpu_memory_help,Results note: the portable Unity metric estimates graphics-driver allocations rather than all physical VRAM usage. Unsupported platforms or builds show Unavailable.,"Unity estimates graphics-driver allocations, not total device VRAM usage. Availability varies by build and platform.",Unity 估計的是圖形驅動程式的配置量，而非裝置 VRAM 的總使用量。可用性因版本與平台而異。
 ui.settings.graphics.benchmark.settings_used,Expandable results section listing the immutable graphics/display settings snapshot used during this benchmark.,Graphics Settings Used,使用的圖形設定
@@ -4312,13 +4312,13 @@ ui.settings.interface.radial_menus.tooltip,Settings > Interface radial-menu drop
 ui.session.accept_host.confirmation,Question offered to a player when the current host leaves. Accepting takes over hosting the existing multiplayer game. Cancel declines the offer.,Take over hosting this game?,要接手成為此遊戲的房主嗎？
 ui.session.become_host.button,Confirmation button accepting an offer to take over as multiplayer host of the existing game.,Become Host,成為房主
 ui.session.offer_host.toggle,"Checkbox on the host’s Main Menu confirmation. When enabled, offer another connected player the host role before leaving. Does not promise that anyone will accept. This explanatory checkbox uses the user-approved sentence casing in English.",Offer another player the option to host before leaving,離開前讓其他玩家選擇是否接手成為房主
-ui.session.offering_host.status,Progress message while offering connected players the role of host before leaving. Cancel is available until migration begins.,Waiting for a player to accept hosting…,正在等待玩家接受成為房主…
+ui.session.offering_host.status,Progress message while offering connected players the role of host before leaving. Cancel is available until migration begins.,Waiting for a player to accept hosting...,正在等待玩家接受成為房主…
 ui.session.allow_join.button,Discord join-request notification action. Allows the named requesting player to join this game; Cancel declines.,Allow Join,允許加入
 ui.pdf.search.button,Button confirming a text search inside the open PDF document.,Search,搜尋
-ui.session.migrating_host.status,"Progress after another player accepts the host role, while migration completes. No cancel action during this committed transition.",Transferring hosting…,正在轉移房主…
+ui.session.migrating_host.status,"Progress after another player accepts the host role, while migration completes. No cancel action during this committed transition.",Transferring hosting...,正在轉移房主…
 ui.hierarchy.snap_points.title,"Attachment Editor section listing snap points owned by the physical object; points align dropped objects, optionally including rotation and tag filters.",Snap Points,吸附點
 ui.hierarchy.add_snap_point.button,Attachment Editor action creating a snap point on the physical object in the private draft. Changes take effect on Apply or Place.,Add Snap Point,新增吸附點
-ui.hierarchy.snap_rotation.help,Attachment Editor checkbox help: enables an optional rotation on this snap point; dropped matching objects align to it.,Also align objects to this snap point’s rotation.,同時依此吸附點的旋轉角度對齊物件。
+ui.hierarchy.snap_rotation.help,Attachment Editor checkbox help: enables an optional rotation on this snap point; dropped matching objects align to it.,Also align objects to this snap point's rotation.,同時依此吸附點的旋轉角度對齊物件。
 ui.settings.interface.radial_menus.controller.label,"Radial Menus dropdown option: gamepads and VR controllers use radials; mouse, keyboard and touch use lists. Default choice. Keep short.",Controller,控制器
 ui.settings.interface.radial_menus.all.label,Radial Menus dropdown option: all input devices prefer radial context menus. Keep short.,All,全部
 ui.settings.interface.radial_menus.none.label,Radial Menus dropdown option: no input devices use radial context menus; use lists. Keep short.,None,無
@@ -4356,7 +4356,7 @@ ui.server_browser.age.detail.seconds,Full elapsed connection-age tooltip compone
 ui.server_browser.age.detail.join,"Join two elapsed-duration components in a tooltip. {0} is the preceding list, {1} is the next component.","{0}, {1}",{0} {1}
 ui.settings.graphics.auto_detect.run,Short action caption in Graphics settings and its confirmation; automatically tests and applies a graphics quality preset. Graphics context is already visible; keep concise for the footer.,Auto Detect,自動偵測
 ui.settings.graphics.auto_detect.confirm,Confirmation before automatic quality testing replaces the table. {0} is the target FPS. Cancellation preserves prior preferences.,Test graphics presets and apply the highest that meets {0} FPS? This replaces the current table; save your game first. Cancelling keeps your settings.,要測試圖形預設組合，並套用達到 {0} FPS 的最高品質嗎？這會取代目前的桌子；請先儲存您的遊戲。取消則會保留您的設定。
-ui.settings.graphics.auto_detect.testing,"Automatic graphics quality progress. {0} is the localized preset name, e.g. High. Used during warm-up and sampling.",Testing {0} quality…,正在測試 {0} 品質…
+ui.settings.graphics.auto_detect.testing,"Automatic graphics quality progress. {0} is the localized preset name, e.g. High. Used during warm-up and sampling.",Testing {0} quality...,正在測試 {0} 品質…
 ui.settings.graphics.auto_detect.applied,Automatic quality result notice. {0} is the localized chosen preset; {1} is the target FPS. Warns that performance depends on table content.,Applied {0} quality for a {1} FPS target. Performance varies by table.,已套用 {0} 品質，目標為 {1} FPS。效能會因桌面而異。
 ui.settings.graphics.auto_detect.below_target,Automatic quality result when even the lowest preset misses the target with headroom. {0} is the localized preset; {1} is the target FPS.,Applied {0} quality. This system could not meet the {1} FPS target with headroom.,已套用 {0} 品質。此系統無法在保有餘裕的情況下達到 {1} FPS 的目標。
 ui.settings.graphics.auto_detect.combined,Benchmark phase caption for graphics and moving physics objects together.,Graphics + Physics,圖形與物理
@@ -4487,7 +4487,7 @@ ui.settings.language.pack_details.title,Settings > Language. Opens file actions 
 ui.settings.language.template.label,Language settings field caption for the selection of which game strings to include in an editable CSV.,Translation Template,翻譯範本
 ui.settings.language.template.core.option,Translation template choice for the menus and controls needed to join and play a game.,Core Gameplay,核心遊戲
 ui.settings.language.template.all.option,Translation template choice including the full set of player-facing game strings.,All Player-Facing Text,所有面向玩家的文字
-ui.settings.language.coverage.progress,Selected translation summary. {0} is the fraction of core gameplay strings translated and {1} is the fraction of all player-facing strings translated. Preserve percentage formatting.,Core gameplay {0:P0} · Overall {1:P0},核心遊戲 {0:P0}・整體 {1:P0}
+ui.settings.language.coverage.progress,Selected translation summary. {0} is the fraction of core gameplay strings translated and {1} is the fraction of all player-facing strings translated. Preserve percentage formatting.,Core gameplay {0:P0} | Overall {1:P0},核心遊戲 {0:P0} | 整體 {1:P0}
 ui.settings.language.expand.action,Action on an editable local translation. Appends missing player-facing keys to the same CSV so the author can translate beyond core gameplay.,Add Remaining Keys,新增剩餘的索引鍵
 ui.authoring.screen_fit,Visual UI screen placement that shrinks an oversized document to fit the player viewport.,Fit to Screen,符合螢幕
 ui.game_options.game_info.playing_time_minutes.label,Game Info and Workshop upload label for the editable range of expected game durations in minutes.,Playing Time (minutes),遊玩時間（分鐘）
@@ -4523,7 +4523,7 @@ ui.decals.saved.empty.help,"Decals menu: empty-state help on the Saved tab, abov
 ui.decals.saved_decals.add.option,"Checkbox in the Add Decal and Edit decal forms. Checked, the decal is also kept in the player's Saved Decals (offered in every game); unchecking it while editing removes the decal from Saved Decals. Short option label.",Add to Saved Decals,加入已儲存貼花
 ui.decals.saved_decals.add.option.tooltip,Tooltip for the Add to Saved Decals checkbox in the Add Decal and Edit decal forms.,"Also keep this decal in Saved Decals, so you can use it in any game.",同時將此貼花保留在已儲存貼花中，讓您在任何遊戲中都能使用。
 ui.tools.snap_point.delete.action,Deletes the individual snap point whose tags are being edited.,Delete Snap Point,刪除吸附點
-ui.game_options.game_keys.empty.help,Shown in Game Options when the current game defines no custom keyboard actions.,Game Keys are shortcuts provided by a game’s scripts. This game hasn’t defined any.,遊戲按鍵是由遊戲腳本提供的快速鍵。此遊戲尚未定義任何按鍵。
+ui.game_options.game_keys.empty.help,Shown in Game Options when the current game defines no custom keyboard actions.,Game Keys are shortcuts provided by a game's scripts. This game hasn't defined any.,遊戲按鍵是由遊戲腳本提供的快捷鍵。此遊戲尚未定義任何按鍵。
 ui.objects.request_spawn.action,Objects library action to configure and place a copy for host approval.,Request Spawn,請求生成
 ui.objects.request_spawn.pending,Confirmation after choosing a placement.,Spawn request sent. Waiting for the host.,已送出生成請求。正在等待房主。
 ui.objects.request_spawn.summary,"Permissions inbox. Player, object name, root piece count.",{0} requested {1} ({2} pieces). Scripts and scripted UI are removed.,{0} 請求了 {1}（{2} 個）。腳本與腳本 UI 會被移除。
@@ -4571,8 +4571,8 @@ ui.authoring.starting_value,"UI Builder. Initial input value in the design, befo
 ui.authoring.when_changed,UI Builder. Event fired when a player changes an input.,On Change,變更時
 ui.authoring.function_name,UI Builder. Name of a Lua function to call.,Function,函式
 ui.authoring.copy_handler,UI Builder. Copy a single empty Lua event handler.,Copy Handler,複製處理函式
-ui.authoring.handler_help,UI Builder. Tooltip for copying one event handler.,"Copy an empty function to fill in with your own Lua. For the template’s code, use Attach UI.",複製一個空函式，供您填入自己的 Lua。若要取得範本的程式碼，請使用「附加 UI」。
-ui.authoring.edit_handler_help,UI Builder. Tooltip for editing a Lua callback.,Open the destination’s script at this function or add an empty function if it’s missing.,在目的地的腳本中開啟此函式；若缺少則新增一個空函式。
+ui.authoring.handler_help,UI Builder. Tooltip for copying one event handler.,"Copy an empty function to fill in with your own Lua. For the template's code, use Attach UI.",複製一個空函式，供您填入自己的 Lua。若要取得範本的程式碼，請使用「附加 UI」。
+ui.authoring.edit_handler_help,UI Builder. Tooltip for editing a Lua callback.,Open the destination's script at this function or add an empty function if it's missing.,在目的地的腳本中開啟此函式；若缺少則新增一個空函式。
 ui.authoring.visibility_help,UI Builder. Visibility field help. Keep the example color names in English.,"Enter player colors such as Red, Blue. Leave blank for everyone. A parent can still limit visibility.",輸入玩家顏色，例如 Red、Blue。留白代表所有人。父層仍可限制可見度。
 ui.authoring.visibility_unknown,UI Builder. Visible To contains an unrecognized color.,Check the player colors. Unknown names are ignored.,請檢查玩家顏色。未知的名稱會被忽略。
 ui.authoring.keep_shared,UI Builder. Keep Value enabled on a shared input.,Changes normally apply to everyone and are saved with the game.,變更通常會套用於所有人，並隨遊戲一併儲存。
@@ -4582,11 +4582,11 @@ ui.authoring.keep_list,UI Builder. List input values are managed by the script.,
 ui.authoring.preview_as,UI Builder. Simulate a player color when previewing a UI.,Preview As,預覽身分
 ui.authoring.preview_help,UI Builder. Local preview instructions.,Try the controls here. Preview reports actions without running Lua or changing the game.,可在此試用控制項。預覽只會回報動作，不會執行 Lua 或變更遊戲。
 ui.authoring.preview_lua,UI Builder. Preview result. {0} is the exact Lua callback name.,"Would call {0}(player, event).","將會呼叫 {0}(player, event)。"
-ui.authoring.preview_game,UI Builder. Preview result. {0} is the localized game action.,Would run the object action “{0}”.,將會執行物件動作「{0}」。
+ui.authoring.preview_game,UI Builder. Preview result. {0} is the localized game action.,"Would run the object action ""{0}"".",將會執行物件動作「{0}」。
 ui.authoring.event_details,UI Builder. Expand the latest local preview event to see its data.,Event Details,事件詳細資料
 ui.authoring.placement_width,UI Builder. Width of the attached UI in pixels.,UI Width,UI 寬度
 ui.authoring.width_help,UI Builder. Canvas width picker tooltip.,Sets the width in pixels for Attach UI or Update UI. Use zoom to change only the editor view.,設定「附加 UI」或「更新 UI」的寬度，單位為像素。使用縮放只會變更編輯器的檢視。
-ui.authoring.table_help,UI Builder. Local table preview toggle tooltip.,Show the attached UI on your own table while editing. Other players’ views stay the same.,編輯時在您自己的桌面上顯示已附加的 UI。其他玩家的畫面維持不變。
+ui.authoring.table_help,UI Builder. Local table preview toggle tooltip.,Show the attached UI on your own table while editing. Other players' views stay the same.,編輯時在您自己的桌面上顯示已附加的 UI。其他玩家的畫面維持不變。
 ui.authoring.selection,UI Builder. Style scope limited to the current selection.,Selection,選取
 ui.authoring.display_on,"UI Builder. Attachment placement mode, such as Screen or Object.",Display On,顯示於
 ui.authoring.anchor,UI Builder. Screen location from which offsets are measured.,Anchor,錨點
@@ -4595,11 +4595,11 @@ ui.authoring.confirm_replace,UI Builder. Confirmation before replacing a differe
 ui.authoring.will_replace,UI Builder. Attachment status when another design occupies the destination.,This will replace the existing UI and its values.,這會取代現有的 UI 及其數值。
 ui.authoring.up_to_date,UI Builder. Attachment status when design and placement match.,The attached UI is up to date.,已附加的 UI 已是最新版本。
 ui.authoring.copy_setup,UI Builder. Generate a standalone Lua script that creates and attaches this document.,Copy Setup Script,複製設定腳本
-ui.authoring.setup_help,UI Builder. Explains the standalone Lua setup script.,"Creates the UI on load with empty callbacks. For the template’s working code, use Attach UI.",在載入時以空的回呼函式建立 UI。若要取得範本可運作的程式碼，請使用「附加 UI」。
+ui.authoring.setup_help,UI Builder. Explains the standalone Lua setup script.,"Creates the UI on load with empty callbacks. For the template's working code, use Attach UI.",在載入時以空的回呼函式建立 UI。若要取得範本可運作的程式碼，請使用「附加 UI」。
 ui.authoring.no_lua,"UI Builder. Attachment has no callbacks, collections or paired script.",No Lua is needed for these controls.,這些控制項不需要 Lua。
-ui.authoring.need_lua,UI Builder. Instructions for integrating the attached UI with Lua.,Use Copy Lua Starter. Merge the code into the destination’s script and run it. Attaching the UI alone leaves the script unchanged.,請使用「複製 Lua 起始範本」。將程式碼合併到目的地的腳本中並執行。僅附加 UI 不會變更腳本。
-ui.authoring.need_handlers,UI Builder. Attachment with Lua callbacks but no paired script.,Attaching only adds the UI. Implement the callbacks in the destination’s script. The starter includes empty functions.,附加只會加入 UI。請在目的地的腳本中實作回呼函式。起始範本內含空函式。
-ui.authoring.need_rows,UI Builder. Attachment with a list and no paired script. Keep API spelling.,Use VisualUI.setItems in the destination’s script to populate the list.,請在目的地的腳本中使用 VisualUI.setItems 來填入清單。
+ui.authoring.need_lua,UI Builder. Instructions for integrating the attached UI with Lua.,Use Copy Lua Starter. Merge the code into the destination's script and run it. Attaching the UI alone leaves the script unchanged.,請使用「複製 Lua 起始範本」。將程式碼合併到目的地的腳本中並執行。僅附加 UI 不會變更腳本。
+ui.authoring.need_handlers,UI Builder. Attachment with Lua callbacks but no paired script.,Attaching only adds the UI. Implement the callbacks in the destination's script. The starter includes empty functions.,附加只會加入 UI。請在目的地的腳本中實作回呼函式。起始範本內含空函式。
+ui.authoring.need_rows,UI Builder. Attachment with a list and no paired script. Keep API spelling.,Use VisualUI.setItems in the destination's script to populate the list.,請在目的地的腳本中使用 VisualUI.setItems 來填入清單。
 ui.authoring.json_error,UI Builder. Malformed JSON in source or a file.,"Check for missing quotes, commas, mismatched brackets or duplicate keys.",請檢查是否有缺少的引號、逗號、不成對的括號或重複的索引鍵。
 ui.authoring.invalid_slot_help,UI Builder. An invalid slot cannot be added to this container.,Each window or collection slot must be unique. Copy the controls inside a slot or choose an unused slot.,每個視窗或集合插槽都必須是唯一的。請將控制項複製到插槽內，或選擇未使用的插槽。
 ui.authoring.target_changed,UI Builder. Attachment revision conflict.,The destination changed. Choose Advanced Options > Reload Target before applying.,目的地已變更。套用前請先選擇「進階選項 > 重新載入目標」。
@@ -4610,14 +4610,14 @@ ui.authoring.shared_tracker,UI Builder. Template title for a round number and on
 ui.authoring.round_number,UI Builder. Current round number in the Shared Tracker example.,Round,回合
 ui.authoring.round_complete,"UI Builder. One checkbox for the table, not a readiness indicator for individual players.",Round Complete,回合完成
 ui.authoring.start_shared,UI Builder. Shared Tracker template description.,Share a round number and checkbox without Lua.,不使用 Lua 即可共用回合數與核取方塊。
-ui.authoring.parent_error,UI Builder. Invalid insertion or move destination.,"Select a container, such as a stack or a window’s Content slot.",請選擇一個容器，例如堆疊或視窗的內容插槽。
+ui.authoring.parent_error,UI Builder. Invalid insertion or move destination.,"Select a container, such as a stack or a window's Content slot.",請選擇一個容器，例如堆疊或視窗的「內容」插槽。
 ui.authoring.pending_help,UI Builder. Pending source or field change prevents the action.,Finish or discard the current edit before continuing.,請先完成或捨棄目前的編輯再繼續。
 ui.authoring.hidden_for_color,UI Builder. Preview guidance when a player color cannot see all controls.,Visible To hides some controls from this player color.,「可見對象」會對此玩家顏色隱藏部分控制項。
 ui.authoring.fit_window,"UI Builder. Resize the root window to its contents, independent of zoom.",Fit Window to Content,視窗符合內容
 ui.authoring.placement_pending,UI Builder. The design or placement differs from the current attachment.,Unapplied changes. Choose Update UI to publish them.,有尚未套用的變更。請選擇「更新 UI」來發佈它們。
 ui.authoring.preview_width,UI Builder. Canvas width while editing a responsive style range.,Preview Width,預覽寬度
-ui.authoring.preview_width_help,UI Builder. Explains the temporary responsive canvas width.,This width only previews a style range. Choose All Widths or leave Styles to set the attached UI’s width.,此寬度僅預覽樣式範圍。請選擇「所有寬度」，或在樣式之外設定已附加 UI 的寬度。
-ui.authoring.need_object_rows,UI Builder. A list on an object without paired Lua. Keep API spelling.,Use self.VisualUI.setItems in the object’s script to populate the list.,請在物件的腳本中使用 self.VisualUI.setItems 來填入清單。
+ui.authoring.preview_width_help,UI Builder. Explains the temporary responsive canvas width.,This width only previews a style range. Choose All Widths or leave Styles to set the attached UI's width.,此寬度僅預覽樣式範圍。請選擇「所有寬度」，或在樣式之外設定已附加 UI 的寬度。
+ui.authoring.need_object_rows,UI Builder. A list on an object without paired Lua. Keep API spelling.,Use self.VisualUI.setItems in the object's script to populate the list.,請在物件的腳本中使用 self.VisualUI.setItems 來填入清單。
 ui.authoring.inherited_visibility,UI Builder. Placeholder for an empty Visible To field when a parent restricts visibility.,Limited by Parent,受父層限制
 ui.authoring.missing_content,UI Builder. Insertion guidance for a window missing its content region.,Add a Slot and set it to Content before adding controls to this window.,請先新增一個插槽並設為「內容」，再於此視窗中新增控制項。
 ui.authoring.missing_item,UI Builder. Insertion guidance for a collection missing its row template.,Add a Slot and set it to Item before adding controls to this collection.,請先新增一個插槽並設為「項目」，再於此集合中新增控制項。
@@ -4808,15 +4808,15 @@ ui.settings.vr.hand_debug_visuals.help,"Help tooltip for vr_hand_debug_visuals i
 ui.settings.interface.hand_drop_glow.label,Interface visibility checkbox for the glow at the bottom of the screen when holding an object that can go into the player’s hand.,Hand Drop Glow,手部放下光暈
 ui.server_browser.steam_offline,Steam client unavailable before server discovery.,Steam is unavailable. Sign in to Steam and refresh.,Steam 無法使用。請登入 Steam 後重新整理。
 ui.server_browser.discovery_timeout,Steam directory did not finish before the deadline.,Steam took too long to return the server list. Try refreshing.,Steam 花了太久時間才回傳伺服器清單。請嘗試重新整理。
-ui.server_browser.verification_unavailable,The public ownership registry is unavailable or still responding. Source is the Steam server list.,Steam listings only · Host verification unavailable,僅顯示 Steam 清單・無法驗證房主
+ui.server_browser.verification_unavailable,The public ownership registry is unavailable or still responding. Source is the Steam server list.,Steam listings only. Host verification unavailable.,僅顯示 Steam 清單。無法驗證房主。
 ui.server_browser.verification_timeout,Steam finished but ownership checks are still incomplete at the deadline.,TTS couldn't finish verifying tables in time. Try refreshing.,TTS 無法及時完成桌子的驗證。請嘗試重新整理。
 ui.server_browser.verification_failed,The current public listings have no matching verified ownership records.,"Steam found tables, but none passed TTS ownership checks. Try refreshing.",Steam 找到了桌子，但沒有任何一張通過 TTS 的擁有權檢查。請嘗試重新整理。
 ui.server_browser.incompatible,All Steam results were incompatible or lacked valid listing data.,Steam returned no usable tables for this game version. Check for updates and refresh.,Steam 沒有為此遊戲版本回傳任何可用的桌子。請檢查更新後重新整理。
 ui.server_browser.diagnostics.copy,Copies the server browser support report to the clipboard.,Copy Diagnostics,複製診斷資訊
 ui.server_browser.diagnostics.copied,Confirmation after copying the server browser support report.,Diagnostics Copied,診斷資訊已複製
 ui.server_browser.diagnostics.hint,Tooltip explaining how to share server discovery diagnostics.,"Paste the diagnostics into your bug report. They include counts and status codes, with no names, IDs or search text.",請將診斷資訊貼到您的錯誤回報中。內容包含數量與狀態碼，不含名稱、ID 或搜尋文字。
-ui.server_browser.diagnostics.summary,"Server browser counts. Steam replies, usable listings for this version, public results after ownership checks, visible rows including friends and saved tables.",Steam {0}  ·  Compatible {1}  ·  Accepted {2}  ·  Shown {3},Steam {0}  ・  相容 {1}  ・  接受 {2}  ・  顯示 {3}
-ui.server_browser.verification_sign_in,Player could not sign in to the TTS service. Steam discovery is still available.,Steam listings only · TTS sign-in failed,僅顯示 Steam 清單・TTS 登入失敗
+ui.server_browser.diagnostics.summary,"Server browser counts. Steam replies, usable listings for this version, public results after ownership checks, visible rows including friends and saved tables.",Steam {0} | Compatible {1} | Accepted {2} | Shown {3},Steam {0} | 相容 {1} | 接受 {2} | 顯示 {3}
+ui.server_browser.verification_sign_in,Player could not sign in to the TTS service. Steam discovery is still available.,Steam listings only. TTS sign-in failed.,僅顯示 Steam 清單。TTS 登入失敗。
 ui.server_browser.empty_unavailable,Public listings passed ownership checks but none are available to display. Do not expose block or moderation details.,No tables are available to show. Try refreshing later.,沒有可顯示的桌子。請稍後再嘗試重新整理。
 ui.main_menu.interface_setup.title,Heading of the first launch dialog for choosing how the interface looks.,Choose Your Interface,選擇您的介面
 ui.main_menu.interface_setup.hint,Reminder below the interface setup title. Theme Editor and Settings are menu names.,Every theme is fully customizable in the Theme Editor. You can change these options anytime in Settings.,每個主題都能在主題編輯器中完整自訂。您隨時可以在設定中變更這些選項。
@@ -4845,7 +4845,7 @@ ui.workshop.sync.incomplete,Workshop startup warning when Steam did not provide 
 ui.workshop.sync.download_failed,Workshop warning after one or more subscribed items failed to download or install.,"Some Workshop items could not be downloaded or saved. Check your connection and Mods folder, then restart Tabletop Simulator to try again.",部分工作坊項目無法下載或儲存。請檢查您的連線與模組資料夾，然後重新啟動桌遊模擬器再試一次。
 ui.workshop.sync.complete,System log confirmation after checking Workshop subscriptions and installing updates.,Workshop mods are up-to-date.,工作坊模組已是最新版本。
 ui.games.save.recovery_folder,Warning when Windows cannot create a file in the regular Saves folder. {0} is the absolute path of the local fallback directory.,Windows could not write to your usual Saves folder. New saves will go to {0} while the folder is unavailable. Both locations appear in Save & Load.,Windows 無法寫入您平常使用的存檔資料夾。在該資料夾無法使用期間，新的存檔會存到 {0}。兩個位置都會顯示在「儲存與載入」中。
-ui.games.save.recovery_badge,Badge on a game saved locally when Windows would not allow access to the regular Saves folder. {0} is the original slot label.,Local backup · {0},本機備份・{0}
+ui.games.save.recovery_badge,Badge on a game saved locally when Windows would not allow access to the regular Saves folder. {0} is the original slot label.,Local backup: {0},本機備份：{0}
 ui.objects.sheet_builder.title,"Objects > Custom entry and window title for a tool that combines several images into one card sheet image. Short title; sheet means a grid image of card faces, not a spreadsheet.",Sheet Builder,圖集建構器
 ui.objects.sheet_builder.about,Objects > Custom entry description for the Sheet Builder: arrange several images into one grid image.,Combine images into a sheet.,將圖片結合成圖集。
 ui.objects.sheet_builder.images,Sheet Builder field label for the list of images placed on the sheet.,Images,圖片
@@ -4854,8 +4854,8 @@ ui.objects.sheet_builder.card_width,"Sheet Builder slider label: width of each c
 ui.objects.sheet_builder.card_height,"Sheet Builder slider label: height of each card on the sheet, in pixels.",Card Height,卡牌高度
 ui.objects.sheet_builder.card_width_help,"Sheet Builder hover help for Card Width. Keep the 8,192 pixel limit intact.","Width of each card on the sheet, in pixels. Every image is stretched to this size. The whole sheet can be at most 8,192 pixels wide.","圖集上每張卡牌的寬度，單位為像素。每張圖片都會被拉伸到這個大小。整張圖集的寬度最多為 8,192 像素。"
 ui.objects.sheet_builder.card_height_help,"Sheet Builder hover help for Card Height. Keep the 8,192 pixel limit intact.","Height of each card on the sheet, in pixels. Every image is stretched to this size. The whole sheet can be at most 8,192 pixels tall.","圖集上每張卡牌的高度，單位為像素。每張圖片都會被拉伸到這個大小。整張圖集的高度最多為 8,192 像素。"
-ui.objects.sheet_builder.summary,"Sheet Builder layout summary. {0} is the number of columns, {1} the number of rows, {2} the sheet width and {3} the sheet height in pixels.",{0} × {1} cards · {2} × {3} px,{0} × {1} 張卡牌・{2} × {3} px
-ui.objects.sheet_builder.limited,"Sheet Builder note shown when a card size slider has reached the largest size that keeps the sheet within the image size limit. Keep the 8,192 pixel limit intact.","Card size is limited so the sheet stays within 8,192 × 8,192 pixels.","卡牌大小有所限制，使圖集維持在 8,192 × 8,192 像素以內。"
+ui.objects.sheet_builder.summary,"Sheet Builder layout summary. {0} is the number of columns, {1} the number of rows, {2} the sheet width and {3} the sheet height in pixels.",{0} x {1} cards ({2} x {3} px),{0} x {1} 張卡牌（{2} x {3} px）
+ui.objects.sheet_builder.limited,"Sheet Builder note shown when a card size slider has reached the largest size that keeps the sheet within the image size limit. Keep the 8,192 pixel limit intact.","Card size is limited so the sheet stays within 8,192 x 8,192 pixels.","卡牌大小有所限制，使圖集維持在 8,192 x 8,192 像素以內。"
 ui.objects.sheet_builder.empty,Sheet Builder canvas placeholder shown before any images are added.,Add images to lay them out on the sheet.,新增圖片以便在圖集上排列。
 ui.objects.sheet_builder.card_help,Sheet Builder hover help on a card in the canvas. {0} is the image's file name.,"{0}
 Drag to change its place on the sheet.","{0}
@@ -4865,7 +4865,7 @@ ui.objects.sheet_builder.cards_per_row_help,"Sheet Builder hover help for Cards 
 ui.objects.sheet_builder.upload_help,Sheet Builder: hover help for the Upload button. Cloud is the player's Steam Cloud file storage in Tabletop Simulator.,"Builds the sheet as shown, at full resolution, and uploads it to your Cloud. You choose the file name and folder first.",以所見的樣子、完整解析度建構圖集，並上傳到您的雲端。您會先選擇檔案名稱與資料夾。
 ui.objects.sheet_builder.file_name,"Sheet Builder: default file name offered when uploading a composed card sheet to Cloud. The player can change it. Keep it short, usable as a file name.",Card Sheet,卡牌圖集
 ui.objects.sheet_builder.uploaded,Sheet Builder: status shown after the composed sheet finished uploading to the player's Cloud storage.,Sheet uploaded to your Cloud.,圖集已上傳到您的雲端。
-ui.objects.sheet_builder.building,"Sheet Builder: status shown over the locked canvas while the card sheet image is being composed, before it uploads to Cloud. In progress; keep the ellipsis character.",Building sheet…,正在建構圖集…
+ui.objects.sheet_builder.building,"Sheet Builder: status shown over the locked canvas while the card sheet image is being composed, before it uploads to Cloud. Keep the trailing ellipsis while the operation is in progress.",Building sheet...,正在建構圖集…
 ui.objects.sheet_builder.output,"Sheet Builder section heading for how the finished sheet image is saved: background, file format and quality.",Output,輸出
 ui.objects.sheet_builder.lock_aspect,"Sheet Builder checkbox label: when on, changing the card width or height changes the other to keep the card's proportions.",Lock Aspect Ratio,鎖定長寬比
 ui.objects.sheet_builder.lock_aspect_help,Sheet Builder hover help for Lock Aspect Ratio.,Keeps each card's width and height in proportion: moving one size slider moves the other.,讓每張卡牌的寬度與高度保持比例：移動其中一個大小滑桿時，另一個也會跟著移動。
@@ -4880,7 +4880,7 @@ ui.objects.sheet_builder.format_jpg,Sheet Builder: JPG image file format choice.
 ui.objects.sheet_builder.format_png,Sheet Builder: PNG image file format choice. A file format name; normally keep it untranslated.,PNG,PNG
 ui.objects.sheet_builder.quality,"Sheet Builder slider label: JPG compression quality, from 10 to 100. JPG is an image file format; keep it untranslated.",JPG Quality,JPG 品質
 ui.objects.sheet_builder.quality_help,Sheet Builder hover help for JPG Quality. Keep the numbers intact.,Image quality from 10 to 100. Lower quality makes a smaller file but blurs fine detail and small text. 95 is almost lossless.,圖片品質，範圍 10 到 100。品質越低，檔案越小，但會讓細節與小字變模糊。95 幾乎是無損。
-ui.objects.sheet_builder.image_size,Sheet Builder: line in a card's hover help giving the original image's size in pixels. {0} is the width and {1} the height. Keep the × sign and px unit.,{0} × {1} px,{0} × {1} px
+ui.objects.sheet_builder.image_size,Sheet Builder: line in a card's hover help giving the original image's size in pixels. {0} is the width and {1} the height. Keep the width x height format and px unit.,{0} x {1} px,{0} x {1} px
 ui.settings.interface.customize.label,Button on the Pro Mode row that shows or hides five interface layout settings.,Customize,自訂
 ui.settings.interface.automatic.label,Default choice for each interface layout setting. It follows the Pro Mode checkbox.,Automatic,自動
 ui.settings.interface.automatic.tooltip,Help for the Automatic option in each interface layout dropdown.,Follow the Pro Mode setting.,跟隨專業模式設定。
@@ -4977,3 +4977,20 @@ Choose the highest level that applies. Lower levels are tagged automatically.","
 
 請選擇符合的最高等級，較低的等級會自動加上標籤。"
 ui.games.filters.scripting.tooltip,Games browser help for the minimum scripting level filter.,Show games with this level of scripting or higher.,顯示具有此腳本等級或更高等級的遊戲。
+ui.modding.game_assets.clear_local.action,Failed downloads popup action. Dismiss current error notifications on this computer only without removing assets or changing the table.,Clear Local Errors,清除本機錯誤
+ui.settings.other.ui_tooltip_delay_object_names.label,"Settings > Other checkbox directly below Basic Tooltip Delay. When on, the tooltip shown when hovering a tabletop object waits for that delay.",Delay Object Names,延遲顯示物件名稱
+ui.settings.other.ui_tooltip_delay_object_names.help,Help for the Delay Object Names checkbox. Basic Tooltip Delay is the setting above it. Values are numbers such as a die's; counts are stack sizes.,"Apply the Basic Tooltip Delay to object names, values and counts.",將基本提示說明延遲套用於物件名稱、數值與數量。
+ui.mods.off.status,"Message shown when the player hides all mod UI with a fixed keyboard shortcut. {0} is that shortcut: Ctrl+Shift+F12, or Cmd+Shift+F12 on macOS. Mod UI means buttons, panels and styles made by mods.",Mod UI has been disabled. Press {0} to re-enable.,UI 模組已停用。按 {0} 可重新啟用。
+ui.tools.drawing.unlocked.label,Draw tool checkbox that also allows drawing on movable pieces.,Draw on Unlocked Objects,在未鎖定的物件上繪圖
+ui.tools.drawing.unlocked.tooltip,Explain which surface receives new strokes and that existing marks move with their object.,Drawings move with the object. Turn this off to draw on the locked surface or table underneath.,繪圖會跟著物件移動。關閉此選項即可在下方已鎖定的表面或桌面上繪圖。
+ui.ui_builder.visual_ui.alpha,Status badge beside Visual UI in the UI Builder header. Alpha is an early development stage.,Alpha,Alpha
+ui.ui_builder.visual_ui.alpha_warning,UI Builder warning before opening Visual UI. Preserve the bold heading and paragraph breaks. XML UI is the recommended format for published mods.,"[b]Visual UI is in Alpha[/b]
+
+Visual UI is still under development. Future updates may break your mods and require you to rebuild your UI from scratch.
+
+We recommend using XML UI for published mods.","[b]視覺化 UI 目前處於 Alpha 階段[/b]
+
+視覺化 UI 仍在開發中。未來的更新可能會讓您的模組失效，並需要您從頭重新建構 UI。
+
+建議已發佈的模組使用 XML UI。"
+ui.ui_builder.visual_ui.alpha_continue,Button to enter Visual UI after acknowledging that future updates may break mods.,Continue Anyway,仍要繼續
