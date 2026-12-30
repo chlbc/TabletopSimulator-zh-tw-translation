@@ -3794,7 +3794,7 @@ ui.authoring.link.linked,Theme Styles linked controls. Shared linked setting or 
 ui.authoring.link.fixed,Theme Styles linked controls. Explicit local value unaffected by theme controls.,Fixed Override,固定覆寫
 ui.authoring.link.surfaces,Theme Styles linked controls. Shared surfaces setting or editor navigation.,All Surfaces,所有表面
 ui.authoring.link.help,Theme Styles linked controls. Guidance for global controls; detailed fixed style overrides retain priority.,Adjust shared styles while keeping their differences. Fixed overrides stay unchanged.,調整共用樣式，同時保留它們之間的差異。固定覆寫維持不變。
-ui.authoring.link.result,"Theme Styles linked controls. Computed linked property. {0} is the base after shared controls, {1} the local offset, {2} the final value.",Base {0} | Adjustment {1} | Result {2},基準 {0} | 調整 {1} | 結果 {2}
+ui.authoring.link.result,"Theme Styles linked controls. Computed linked property. {0} is the base after shared controls, {1} the local offset, {2} the final value.",Base {0} | Adjustment {1} | Result {2},基準 {0}｜調整 {1}｜結果 {2}
 ui.authoring.link.border,Theme Styles linked controls. Shared border setting or editor navigation.,Border Width,邊框寬度
 ui.authoring.link.contrast,"Whole UI percentage-slider label adjusting ordinary interface text contrast against its background. Refers to readability of text, not hover or pressed-state contrast.",Text Contrast,文字對比度
 ui.authoring.link.opacity,Theme Styles linked controls. Shared opacity setting or editor navigation.,Opacity,不透明度
@@ -4064,7 +4064,7 @@ ui.players.kick.confirmation,Player menu confirmation. {0} is the player name. K
 ui.players.ban.confirmation,Player menu confirmation. {0} is the player name. Ban removes the player and prevents rejoining this host.,Ban {0}?,要禁止 {0} 加入嗎？
 ui.players.give_host.confirmation,Player menu confirmation. {0} is the recipient player name. Transfers hosting authority to that player.,Give host control to {0}?,要將房主控制權交給 {0} 嗎？
 ui.settings.language.unsubscribe_failed.error,Settings > Language. Error after Steam rejected or failed an unsubscribe. The installed file and selection are preserved.,Could not unsubscribe. Your translation is still installed. Reconnect to Steam and try again.,無法取消訂閱。您的翻譯仍然安裝著。請重新連線到 Steam 後再試一次。
-ui.settings.language.coverage.status,Settings > Language. Validation summary. {0} is usable overrides including legacy matches; {1} is legacy matches; {2} is terms falling back to built-in text; {3} is unknown rows; {4} is rejected values with incompatible placeholders.,Translated: {0} | Legacy: {1} | English fallback: {2} | Unknown keys: {3} | Invalid entries: {4},已翻譯：{0} | 舊版：{1} | 英文備援：{2} | 未知索引鍵：{3} | 無效項目：{4}
+ui.settings.language.coverage.status,Settings > Language. Validation summary. {0} is usable overrides including legacy matches; {1} is legacy matches; {2} is terms falling back to built-in text; {3} is unknown rows; {4} is rejected values with incompatible placeholders.,Translated: {0} | Legacy: {1} | English fallback: {2} | Unknown keys: {3} | Invalid entries: {4},已翻譯：{0}｜舊版：{1}｜英文備援：{2}｜未知索引鍵：{3}｜無效項目：{4}
 ui.settings.language.rejected_file.error,Settings > Language. Discovery validation failure. {0} contains the file path and technical parser error. Do not translate the supplied path or details.,Rejected CSV: {0},已拒絕的 CSV：{0}
 ui.settings.language.publish_source.description,"Settings > Language. Translation publisher source label. {0} is the pinned full CSV path; {1} is its language code. File edits are revalidated at submission, even if the active UI language changes.","Source: {0}
 Language: {1}. File edits are reloaded when you upload.","來源：{0}
@@ -4487,7 +4487,7 @@ ui.settings.language.pack_details.title,Settings > Language. Opens file actions 
 ui.settings.language.template.label,Language settings field caption for the selection of which game strings to include in an editable CSV.,Translation Template,翻譯範本
 ui.settings.language.template.core.option,Translation template choice for the menus and controls needed to join and play a game.,Core Gameplay,核心遊戲
 ui.settings.language.template.all.option,Translation template choice including the full set of player-facing game strings.,All Player-Facing Text,所有面向玩家的文字
-ui.settings.language.coverage.progress,Selected translation summary. {0} is the fraction of core gameplay strings translated and {1} is the fraction of all player-facing strings translated. Preserve percentage formatting.,Core gameplay {0:P0} | Overall {1:P0},核心遊戲 {0:P0} | 整體 {1:P0}
+ui.settings.language.coverage.progress,Selected translation summary. {0} is the fraction of core gameplay strings translated and {1} is the fraction of all player-facing strings translated. Preserve percentage formatting.,Core gameplay {0:P0} | Overall {1:P0},核心遊戲 {0:P0}｜整體 {1:P0}
 ui.settings.language.expand.action,Action on an editable local translation. Appends missing player-facing keys to the same CSV so the author can translate beyond core gameplay.,Add Remaining Keys,新增剩餘的索引鍵
 ui.authoring.screen_fit,Visual UI screen placement that shrinks an oversized document to fit the player viewport.,Fit to Screen,符合螢幕
 ui.game_options.game_info.playing_time_minutes.label,Game Info and Workshop upload label for the editable range of expected game durations in minutes.,Playing Time (minutes),遊玩時間（分鐘）
@@ -4815,7 +4815,7 @@ ui.server_browser.incompatible,All Steam results were incompatible or lacked val
 ui.server_browser.diagnostics.copy,Copies the server browser support report to the clipboard.,Copy Diagnostics,複製診斷資訊
 ui.server_browser.diagnostics.copied,Confirmation after copying the server browser support report.,Diagnostics Copied,診斷資訊已複製
 ui.server_browser.diagnostics.hint,Tooltip explaining how to share server discovery diagnostics.,"Paste the diagnostics into your bug report. They include counts and status codes, with no names, IDs or search text.",請將診斷資訊貼到您的錯誤回報中。內容包含數量與狀態碼，不含名稱、ID 或搜尋文字。
-ui.server_browser.diagnostics.summary,"Server browser counts. Steam replies, usable listings for this version, public results after ownership checks, visible rows including friends and saved tables.",Steam {0} | Compatible {1} | Accepted {2} | Shown {3},Steam {0} | 相容 {1} | 接受 {2} | 顯示 {3}
+ui.server_browser.diagnostics.summary,"Server browser counts. Steam replies, usable listings for this version, public results after ownership checks, visible rows including friends and saved tables.",Steam {0} | Compatible {1} | Accepted {2} | Shown {3},Steam {0}｜相容 {1}｜接受 {2}｜顯示 {3}
 ui.server_browser.verification_sign_in,Player could not sign in to the TTS service. Steam discovery is still available.,Steam listings only. TTS sign-in failed.,僅顯示 Steam 清單。TTS 登入失敗。
 ui.server_browser.empty_unavailable,Public listings passed ownership checks but none are available to display. Do not expose block or moderation details.,No tables are available to show. Try refreshing later.,沒有可顯示的桌子。請稍後再嘗試重新整理。
 ui.main_menu.interface_setup.title,Heading of the first launch dialog for choosing how the interface looks.,Choose Your Interface,選擇您的介面
