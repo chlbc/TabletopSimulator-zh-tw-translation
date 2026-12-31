@@ -1734,7 +1734,7 @@ ui.settings.graphics.smaa.tooltip,Graphics tooltip explaining SMAA postprocessin
 ui.tools.snap.label,Table tool that creates snap points to position objects.,Snap,吸附
 ui.tools.snap.creation_tags.label,Snap-tool setting choosing tags assigned to newly created snap points.,Snap Point Creation Tags,吸附點建立標籤
 ui.object.snap_point.tags.label,Snap-point editor field choosing tags that filter compatible objects.,Snap Point Tags,吸附點標籤
-ui.help.snap_points.description,Help for editing an existing positional snap point.,Snap points attract nearby objects. Click a marker to edit its tags or delete the point.,吸附點會吸引附近的物件。點擊標記可編輯其標籤或刪除該吸附點。
+ui.help.snap_points.description,Help for editing an existing positional snap point.,Snap points attract nearby objects. Left-click a marker to remove the point. Right-click to edit its tags.,吸附點會吸引附近的物件。左鍵點擊標記可移除該點。按右鍵可編輯其標籤。
 ui.game_options.grid.snapping.label,Grid option controlling automatic alignment when objects are dropped.,Snapping,吸附
 ui.games.classic.solitaire.name,Name of the built-in Solitaire card game.,Solitaire,單人接龍
 ui.jigsaw.solve.action,Puzzle action to arrange the pieces into the solved picture.,Solve,解答
@@ -1953,8 +1953,8 @@ ui.tools.move.help,"Move-gizmo instruction; {0} selects, {2} enables snapping, {
 ui.tools.rotate.help,"Rotation-gizmo instruction; {0} selects, {2} enables rotation snapping.","Select an object {0}, then drag the gizmo to rotate it. Hold {2} for snapping.",選取物件 {0}，然後拖曳操作軸來旋轉它。按住 {2} 可吸附。
 ui.tools.rotation_value.help,Rotation-value editor instruction; {0} selects an object. Values are labels/numbers on dice or tile sides.,Select an object {0} to edit the values shown for its rotations. Useful for custom dice and tiles.,選取物件 {0}，以編輯其各個旋轉所對應的數值。適用於自訂骰子與板塊。
 ui.tools.scale.help,"Scale-gizmo instruction; {0} selects, {2} enables snapping, {3} scales all axes together.","Select an object {0}, then drag the gizmo to scale it. Hold {2} for snapping or {3} to scale all axes together.",選取物件 {0}，然後拖曳操作軸來縮放它。按住 {2} 可吸附，或按住 {3} 同時縮放所有軸向。
-ui.tools.snap_point.help,Snap tool bindings: {0} places a point. Either {0} or {1} opens the clicked marker.,"Use {0} to place a snap point. Nearby objects snap to it. On a marker, use {0} or {1} to edit tags or delete the point.",使用 {0} 放置吸附點。附近的物件會吸附到它上面。在標記上使用 {0} 或 {1} 可編輯標籤或刪除該點。
-ui.tools.rotation_snap.help,Rotation snap tool bindings: {0} places a point. Either {0} or {1} opens the clicked marker.,"Use {0} to place a rotation snap point. Nearby objects match its position and rotation. On a marker, use {0} or {1} to edit tags or delete the point.",使用 {0} 放置旋轉吸附點。附近的物件會符合它的位置與旋轉角度。在標記上使用 {0} 或 {1} 可編輯標籤或刪除該點。
+ui.tools.snap_point.help,Snap tool bindings. {0} places a point and {1} opens its tags. A left mouse click on the marker deletes it.,Use {0} to place a snap point. Nearby objects snap to it. Use {1} to edit tags. Left-click a marker to remove the point.,使用 {0} 放置吸附點。附近的物件會吸附到它上面。使用 {1} 可編輯標籤。左鍵點擊標記可移除該點。
+ui.tools.rotation_snap.help,Rotation snap tool bindings. {0} places a point and {1} opens its tags. A left mouse click on the marker deletes it.,Use {0} to place a rotation snap point. Nearby objects match its position and rotation. Use {1} to edit tags. Left-click a marker to remove the point.,使用 {0} 放置旋轉吸附點。附近的物件會符合它的位置與旋轉角度。使用 {1} 可編輯標籤。左鍵點擊標記可移除該點。
 ui.tools.spring_joint.help,"Spring-joint instruction; {0} connects objects, {1} opens options to adjust the elastic connection.",Drag {0} between objects to connect them with a spring. Open object options {1} and choose Joint to adjust the spring.,在物件之間拖曳 {0}，以彈簧將它們連接起來。開啟物件選項 {1} 並選擇「關節」即可調整彈簧。
 ui.tools.text.help,Text-tool instruction; {0} clicks a locked object to create or edit text.,Click {0} on a locked object to add or edit text. Adjust the font size and color in the text editor.,在已鎖定的物件上點擊 {0} 可新增或編輯文字。請在文字編輯器中調整字型大小與顏色。
 ui.tools.volume_scale.help,"Volume-scale gizmo instruction; {0} selects, {2} enables snapping, {3} stretches from the center.","Select an object {0}, then drag a side to stretch it. Hold {2} for snapping or {3} to scale from the center.",選取物件 {0}，然後拖曳其一側來拉伸。按住 {2} 可吸附，或按住 {3} 從中心縮放。
@@ -4039,9 +4039,9 @@ ui.main_menu.rejoin.prompt,One-time main-menu popup after leaving a previously j
 ui.server_browser.rejoin_unavailable,Persistent Server Browser rejoin could not find an unambiguous available game owned by the saved host.,The last game is unavailable. Its host may be offline or the game may be full.,上一場遊戲無法使用。其房主可能已離線，或遊戲人數已滿。
 ui.connection.host_closed.error,Player-facing connection explanation. Internal transport names and technical diagnostics stay in logs.,The host closed the game.,房主已關閉遊戲。
 ui.connection.lost.error,Player-facing connection explanation. Internal transport names and technical diagnostics stay in logs.,Connection to the game was lost. Check your internet connection and try again.,與遊戲的連線已中斷。請檢查您的網際網路連線後再試一次。
-ui.connection.join_failed.error,Player-facing connection explanation. Internal transport names and technical diagnostics stay in logs.,Could not connect to the game. Please try again.,無法連線到遊戲。請再試一次。
-ui.connection.timed_out.error,Player-facing connection explanation. Internal transport names and technical diagnostics stay in logs.,The game did not respond. Please try again.,遊戲沒有回應。請再試一次。
-ui.connection.password.error,Player-facing connection explanation. Internal transport names and technical diagnostics stay in logs.,Incorrect password. Please try again.,密碼錯誤。請再試一次。
+ui.connection.join_failed.error,Player-facing connection explanation. Internal transport names and technical diagnostics stay in logs.,Could not connect to the game.,無法連線到遊戲。
+ui.connection.timed_out.error,Player-facing connection explanation. Internal transport names and technical diagnostics stay in logs.,The game did not respond.,遊戲沒有回應。
+ui.connection.password.error,Shown above the empty password field when a server rejects the previous password.,Incorrect password.,密碼錯誤。
 ui.connection.full.error,Player-facing connection explanation. Internal transport names and technical diagnostics stay in logs.,This game is full.,這場遊戲已滿。
 ui.connection.version.error,Player-facing connection explanation. Internal transport names and technical diagnostics stay in logs.,You and the host are using different versions of Tabletop Simulator. Update the game and try again.,您與房主使用的桌遊模擬器版本不同。請更新遊戲後再試一次。
 ui.connection.invitation.error,Player-facing connection explanation. Internal transport names and technical diagnostics stay in logs.,This game requires an invitation. Ask the host to invite you.,這場遊戲需要邀請。請向房主索取邀請。
@@ -4829,7 +4829,7 @@ ui.settings.mod_permissions.scripts,Subtab for remembered script setups on this 
 ui.settings.mod_permissions.manage,Chat shortcut to the relevant mod permission settings.,Manage Mod Permissions,管理模組權限
 ui.game_options.permissions.players,Game Options tab controlling which actions players can take at this table.,Player Permissions,玩家權限
 ui.game_options.permissions.manage,Chat shortcut for host controls such as Spawn Requests.,Manage Player Permissions,管理玩家權限
-ui.settings.mod_permissions.explanation,Explains revoking a remembered script approval.,Only the exact scripts and edits you approved can run again. Expand a group to review its individual approvals. Revoking approval cannot undo earlier edits.,只有您核准過的確切腳本與編輯內容才能再次執行。展開群組可檢視其中個別的核准項目。撤銷核准無法復原先前的編輯。
+ui.settings.mod_permissions.explanation,Explains revoking a remembered script approval.,An installer can write scripts to objects on this table. Other approvals cover one exact operation. Revoking an approval does not undo earlier changes.,安裝程式可以將腳本寫入此桌上的物件。其他核准只涵蓋一項確切的操作。撤銷核准無法復原先前的變更。
 ui.settings.mod_permissions.empty,Empty state in Script Permissions.,No remembered script approvals,沒有已記住的腳本核准
 ui.settings.mod_permissions.revoke,Forget this script approval.,Revoke,撤銷
 ui.settings.mod_permissions.clear,Remove all remembered script approvals on this computer.,Revoke All,全部撤銷
@@ -4995,3 +4995,6 @@ We recommend using XML UI for published mods.","[b]視覺化 UI 目前處於 Alp
 建議已發佈的模組使用 XML UI。"
 ui.ui_builder.visual_ui.alpha_continue,Button to enter Visual UI after acknowledging that future updates may break mods.,Continue Anyway,仍要繼續
 ui.server_browser.refresh.stale,Brief warning beside the server count when a Steam refresh fails but earlier results remain visible.,List may be out of date.,清單可能已過時。
+ui.games.dlc_games.sale.badge,Short badge in Games when multiple DLC titles are discounted.,Sale,特價
+ui.games.dlc_games.sale.view,Games overview badge when every available DLC has the same discount. {0} is the whole percentage off.,{0}% Off,折扣 {0}%
+ui.games.dlc_games.sale.discount,Badge on an unowned DLC game. {0} is the whole percentage off on Steam.,-{0}%,-{0}%
