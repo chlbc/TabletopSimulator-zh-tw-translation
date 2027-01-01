@@ -6,6 +6,8 @@
 產品與平台,Steam Cloud / Cloud,Steam 雲端 / 雲端,單獨出現的 Cloud 譯「雲端」
 產品與平台,Steam,Steam,不翻
 產品與平台,Steam Relay,Steam 中繼,
+產品與平台,Steam Networking,Steam 網路連線,依 Steamworks 文獻庫繁體中文官方譯名
+產品與平台,Steam Datagram Relay (SDR),Steam 資料包轉送（SDR）,依 Steamworks 文獻庫繁體中文官方譯名；其中 relay 官方譯為「轉送」
 產品與平台,Kickstarter,Kickstarter,不翻
 產品與平台,Discord,Discord,不翻
 產品與平台,DLC,DLC,保留縮寫；全寫為「downloadable content」→ 可下載內容
@@ -297,7 +299,7 @@
 區域與工具,Text Tool,文字工具,
 區域與工具,3D Text,3D 文字,
 區域與工具,Pixel Paint,像素繪圖,
-區域與工具,Top Bar,上方工具列,
+區域與工具,Top Bar,頂端列,
 區域與工具,Global Menu,全域選單,
 區域與工具,Context Menu,右鍵選單,Contextual →「情境」
 區域與工具,Object Menu,物件選單,
@@ -427,7 +429,7 @@
 輸入與按鍵,Gamepad,遊戲手把,
 輸入與按鍵,Controller,控制器,VR 與手把皆用
 輸入與按鍵,Binding / Bind,按鍵配置 / 配置,
-輸入與按鍵,Hotkey,快速鍵,
+輸入與按鍵,Hotkey / Shortcut（鍵盤）,快速鍵,不用「快捷鍵」；Shortcut Animations 等非鍵盤的 shortcut 另譯
 輸入與按鍵,Modifier,修飾鍵,
 輸入與按鍵,Alternate Actions,替代動作,
 輸入與按鍵,Key,按鍵,
@@ -713,9 +715,8 @@ VR,Inertia,慣性,
 音樂與字型,Track,曲目,
 音樂與字型,Audio clip,音訊片段,
 音樂與字型,Amaranth / Inconsolata,不翻,字型名稱
-人稱與語氣,You,您,
-人稱與語氣,Your,您的,
-人稱與語氣,Yourself,您自己,
+人稱與語氣,You / Your / Yourself（單數）,您 / 您的 / 您自己,一律使用敬稱「您」，不用「你」
+人稱與語氣,You / Your（複數）,你們 / 你們的,複數的 you 用「你們」，不用「您們」
 翻譯格式規則,{0} {1} {2} …,原樣保留,可移動位置，不可更動編號；含格式如 {0:N0}、{0:P0} 一併保留
 翻譯格式規則,<Left Click> <Right Bumper> <Esc> 等,原樣保留,<> 內為控制項代號，英文保留不翻
 翻譯格式規則,<Root Folder> <Player> <Add description...>,保留角括號,角括號為可見標點；<Root Folder> 可譯為 <根資料夾>、<Player> 譯為 <玩家>（待確認）

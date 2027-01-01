@@ -654,6 +654,8 @@ ui.tools.drawing.erase_own.tooltip,Drawing action help erasing only lines drawn 
 ui.measurement.origin.edge.label,Ruler origin option measuring from the hovered object's edge rather than its center.,Edge,邊緣
 ui.common.edit.button,Shared action editing the selected item; short imperative verb.,Edit,編輯
 ui.notes.edit.tooltip,On-screen notes action entering text-edit mode.,Edit Note,編輯筆記
+ui.tags.rename.action,Action and dialog title for changing a tag name everywhere in the current game.,Rename Tag,重新命名標籤
+ui.tags.rename.invalid,Error when renaming a tag to a blank or duplicate name.,Enter a tag name that is not already in use.,請輸入尚未被使用的標籤名稱。
 ui.tags.edit.button,Action opening tag editing for the selected objects or zone.,Edit Tags,編輯標籤
 ui.tags.edit_open.button,Legacy tag-edit action with ellipsis indicating a further dialog.,Edit Tags...,編輯標籤…
 ui.fog.tags.edit.tooltip,Action help editing interaction tags on a Fog of War zone.,Edit tags on fog of war zone.,編輯戰爭迷霧區域的標籤。
@@ -2509,7 +2511,7 @@ ui.settings.other.group_into_bag_first.help,Help tooltip for the group_into_bag_
 ui.settings.other.mouse_shake_threshold.help,Help tooltip for the mouse_shake_threshold setting in Settings > Misc. Describe the actual effect of this local preference. Hand means the card area; component means a tabletop object. Preserve any command identifiers and control tokens.,Determines amount of jostling mouse requires to 'shake' held component.,決定滑鼠需要多大幅度的晃動，才會「搖動」手上的元件。
 ui.settings.other.component_wrap_states.help,Help tooltip for the component_wrap_states setting in Settings > Misc. Describe the actual effect of this local preference. Hand means the card area; component means a tabletop object. Preserve any command identifiers and control tokens.,When ON the Next State and Prev State commands will wrap around available states.,開啟時，「下一個狀態」與「上一個狀態」指令會在所有可用狀態間循環。
 ui.settings.other.double_click_container_grab.help,Help tooltip for the double_click_container_grab setting in Settings > Misc. Describe the actual effect of this local preference. Hand means the card area; component means a tabletop object. Preserve any command identifiers and control tokens.,"When ON you must double-click to pick up a container (deck, stack, etc), rather than long-press.",開啟時，必須雙擊才能拿起容器（牌堆、堆疊等），而非長按。
-ui.settings.other.card_is_a_deck_for_hotkeys.help,Help tooltip for the card_is_a_deck_for_hotkeys setting in Settings > Misc. Describe the actual effect of this local preference. Hand means the card area; component means a tabletop object. Preserve any command identifiers and control tokens.,"When enabled, number keys draw a single card. Cards with states still use number keys to change state when that shortcut is enabled.",啟用時，按數字鍵會抽出單張卡牌。若已啟用該快速鍵，具有多個狀態的卡牌仍會以數字鍵切換狀態。
+ui.settings.other.card_is_a_deck_for_hotkeys.help,Help tooltip for the card_is_a_deck_for_hotkeys setting in Settings > Misc. Describe the actual effect of this local preference. Hand means the card area; component means a tabletop object. Preserve any command identifiers and control tokens.,"With Hand Component Hotkey Draw on, pressing a number draws a single card even if it has multiple states. Turn this off to use number keys to switch card states.",開啟「手牌元件快速鍵抽牌」時，按數字鍵會抽出單張卡牌，即使它有多個狀態也一樣。關閉此選項即可用數字鍵切換卡牌狀態。
 ui.settings.other.hand_component_hotkey_draw.help,Help tooltip for the hand_component_hotkey_draw setting in Settings > Misc. Describe the actual effect of this local preference. Hand means the card area; component means a tabletop object. Preserve any command identifiers and control tokens.,When ON pressing a number on a component which can be held in hand will draw it.,開啟時，在可放入手牌的元件上按數字會抽出該數量。
 ui.settings.other.keyboard_single_digit_by_default.help,Help tooltip for the keyboard_single_digit_by_default setting in Settings > Misc. Describe the actual effect of this local preference. Hand means the card area; component means a tabletop object. Preserve any command identifiers and control tokens.,"When ON typing numbers on components will trigger the relevant action on the first digit typed, unless prefixed by a '0'",開啟時，在元件上輸入數字會在輸入第一個數字時觸發相關動作，除非以「0」作為開頭。
 ui.settings.other.negative_typed_numbers.help,Help tooltip for the negative_typed_numbers setting in Settings > Misc. Describe the actual effect of this local preference. Hand means the card area; component means a tabletop object. Preserve any command identifiers and control tokens.,When ON pressing `Minus` before typing a number on component will enter a negative number.  Remember to unbind the `Minus` key from Scale Down!,開啟時，在元件上輸入數字之前按下 `-` 會輸入負數。請記得將 `-` 鍵從「縮小」中解除配置！
@@ -4141,7 +4143,7 @@ ui.settings.controls.toggle_inspect.label,Keyboard and mouse Controls preference
 ui.settings.controls.toggle_inspect.tooltip,Tooltip for the keyboard/mouse toggle Inspect preference. Describes tap-to-toggle rather than hold-to-view.,Press Inspect to open or close the preview instead of holding the control.,按下「檢視」即可開啟或關閉預覽，而不必按住該控制。
 ui.help.controls.pan_controller.description,Help for optional directly bound controller camera pan directions. Unlike the default cursor pan chord these do not require the Alternate Actions modifier.,Pans the camera without holding Alternate Actions.,不需按住替代動作即可平移視角。
 ui.settings.interface.pro_mode.label,Local Interface checkbox label. Opt-in compact HUD and complete context menus; no permissions change.,Pro Mode,專業模式
-ui.settings.interface.pro_mode.tooltip,Help for the Pro Mode checkbox. Compact HUD and full context menus; the default interface still exposes every tool.,Use compact controls and full context menus. Settings on Automatic follow Pro Mode.,使用精簡的控制項與完整的右鍵選單。設為「自動」的設定會跟隨專業模式。
+ui.settings.interface.pro_mode.tooltip,Help for Pro Mode in Settings > Interface and Choose Your Interface. Automatic is the name of a layout option.,"A compact interface for experienced players, with fewer text labels and more advanced controls visible by default. Settings on Automatic follow Pro Mode.",為資深玩家設計的精簡介面，預設顯示較少的文字標籤與更多進階控制項。設為「自動」的設定會跟隨專業模式。
 ui.vr.bindings.hand,"VR controls, tutorial and Help. Controller bindings replace numbered placeholders; preserve each placeholder. Physical Hands means the VR hand interaction mode.",Hand,手
 ui.vr.bindings.action.handgrasp,"VR controls, tutorial and Help. Controller bindings replace numbered placeholders; preserve each placeholder. Physical Hands means the VR hand interaction mode.",Grasp (Physical Hands),握取（實體手部）
 ui.vr.bindings.action.handpinch,"VR controls, tutorial and Help. Controller bindings replace numbered placeholders; preserve each placeholder. Physical Hands means the VR hand interaction mode.",Pinch (Physical Hands),捏取（實體手部）
@@ -4232,6 +4234,9 @@ ui.objects.table_builder.surface_color,Table Builder playing surface color picke
 ui.objects.table_builder.frame_texture,Table Builder image input overriding named frame material base textures.,Table Texture,桌面材質
 ui.objects.table_builder.surface_image,Table Builder custom playing surface image input.,Custom Surface Image,自訂桌面圖片
 ui.objects.table_builder.surface_dimensions,"Gray hint under the Table Builder Custom Surface Image field showing the playing surface's current aspect ratio, so players can size an image to fit. The argument is the long side relative to a short side of 1, such as 3 or 3.5; keep ""1:"" before it.",Surface Dimensions: 1:{0},桌面比例：1:{0}
+ui.objects.table_builder.match_image_ratio,Button under Custom Surface Image that resizes the playing surface to match the image.,Match Image Ratio,符合圖片比例
+ui.objects.table_builder.match_image_ratio_help,Tooltip for fitting a Table Builder surface to the loaded image.,Resize the playing surface to fit the image without stretching it. Keep the table width when possible.,調整桌面大小以符合圖片，且不拉伸圖片。可行時保持桌子寬度不變。
+ui.objects.table_builder.match_image_ratio_limit,Tooltip when the image proportions cannot fit within the table size limits.,This image is too wide or too tall to fit within the table size limits.,此圖片太寬或太高，無法符合桌子大小的限制。
 ui.objects.table_builder.drawers_closed,Table Builder drawer open/close checkbox label. Checked means closed.,Open/Close Drawers,開啟／關閉抽屜
 ui.objects.table_builder.drawers_closed_help,Tooltip explaining the Table Builder drawer checkbox state.,Checked closes the drawers; unchecked opens them.,勾選時關閉抽屜；未勾選時開啟抽屜。
 ui.objects.table_builder.frame_material,Table Builder frame material selector.,Table Frame Material,桌框材質
@@ -4846,7 +4851,7 @@ ui.workshop.sync.download_failed,Workshop warning after one or more subscribed i
 ui.workshop.sync.complete,System log confirmation after checking Workshop subscriptions and installing updates.,Workshop mods are up-to-date.,工作坊模組已是最新版本。
 ui.games.save.recovery_folder,Warning when Windows cannot create a file in the regular Saves folder. {0} is the absolute path of the local fallback directory.,Windows could not write to your usual Saves folder. New saves will go to {0} while the folder is unavailable. Both locations appear in Save & Load.,Windows 無法寫入您平常使用的存檔資料夾。在該資料夾無法使用期間，新的存檔會存到 {0}。兩個位置都會顯示在「儲存與載入」中。
 ui.games.save.recovery_badge,Badge on a game saved locally when Windows would not allow access to the regular Saves folder. {0} is the original slot label.,Local backup: {0},本機備份：{0}
-ui.objects.sheet_builder.title,"Objects > Custom entry and window title for a tool that combines several images into one card sheet image. Short title; sheet means a grid image of card faces, not a spreadsheet.",Sheet Builder,圖集建構器
+ui.objects.sheet_builder.title,"Objects > Custom entry and window title for a tool that combines several images into one card sheet image. Short title; sheet means a grid image of card faces, not a spreadsheet.",Card Sheet Builder,卡牌圖集建構器
 ui.objects.sheet_builder.about,Objects > Custom entry description for the Sheet Builder: arrange several images into one grid image.,Combine images into a sheet.,將圖片結合成圖集。
 ui.objects.sheet_builder.images,Sheet Builder field label for the list of images placed on the sheet.,Images,圖片
 ui.objects.sheet_builder.card_size,Sheet Builder section heading for the card width and height sliders.,Card Size,卡牌大小
@@ -4881,7 +4886,7 @@ ui.objects.sheet_builder.format_png,Sheet Builder: PNG image file format choice.
 ui.objects.sheet_builder.quality,"Sheet Builder slider label: JPG compression quality, from 10 to 100. JPG is an image file format; keep it untranslated.",JPG Quality,JPG 品質
 ui.objects.sheet_builder.quality_help,Sheet Builder hover help for JPG Quality. Keep the numbers intact.,Image quality from 10 to 100. Lower quality makes a smaller file but blurs fine detail and small text. 95 is almost lossless.,圖片品質，範圍 10 到 100。品質越低，檔案越小，但會讓細節與小字變模糊。95 幾乎是無損。
 ui.objects.sheet_builder.image_size,Sheet Builder: line in a card's hover help giving the original image's size in pixels. {0} is the width and {1} the height. Keep the width x height format and px unit.,{0} x {1} px,{0} x {1} px
-ui.settings.interface.customize.label,Button on the Pro Mode row that shows or hides five interface layout settings.,Customize,自訂
+ui.settings.interface.customize.label,Button next to Pro Mode that shows or hides the interface layout settings in Settings and Choose Your Interface.,Customize,自訂
 ui.settings.interface.automatic.label,Default choice for each interface layout setting. It follows the Pro Mode checkbox.,Automatic,自動
 ui.settings.interface.automatic.tooltip,Help for the Automatic option in each interface layout dropdown.,Follow the Pro Mode setting.,跟隨專業模式設定。
 ui.settings.interface.top_bar.tooltip,Help for the Top Bar layout setting. Visibility has its own control.,Choose how commands appear on the Top Bar.,選擇指令在上方工具列上的顯示方式。
@@ -4998,3 +5003,18 @@ ui.server_browser.refresh.stale,Brief warning beside the server count when a Ste
 ui.games.dlc_games.sale.badge,Short badge in Games when multiple DLC titles are discounted.,Sale,特價
 ui.games.dlc_games.sale.view,Games overview badge when every available DLC has the same discount. {0} is the whole percentage off.,{0}% Off,折扣 {0}%
 ui.games.dlc_games.sale.discount,Badge on an unowned DLC game. {0} is the whole percentage off on Steam.,-{0}%,-{0}%
+ui.library.grid_density.tooltip,Help for the per-window grid size button in Games and Objects and container Search.,Grid density. Automatic follows Window Density in Settings.,網格密度。設為「自動」時，會跟隨設定中的視窗密度。
+ui.library.view_options.tooltip,Sliders button in the row above the library grid.,View Options,檢視選項
+ui.library.sort_by.label,Heading above sorting choices in the library view menu.,Sort By,排序方式
+ui.library.folder_view.label,Heading above the shared library folder layout choices.,Folder View,資料夾檢視
+ui.library.compact_folders.label,Show folders above the items in the library.,Compact Folders,精簡資料夾
+ui.library.folder_tree.label,Show resizable folder tree in the library sidebar.,Sidebar Tree,側邊欄樹狀結構
+ui.library.grid_density.label,Heading for the size of games and objects in this window.,Grid Density,網格密度
+ui.library.categories.count,Number of category cards on the Components tab of Objects. {0} is the count.,{0} Categories,{0} 個類別
+ui.library.grid_density.automatic,Library grid size that follows Window Density. {0} is the resolved Compact or Comfortable label.,Automatic ({0}),自動（{0}）
+ui.library.game.single,Count beside the library title when only one game is listed.,1 Game,1 個遊戲
+ui.library.object.single,Count beside the library title when only one object is listed.,1 Object,1 個物件
+ui.library.file.single,Count beside the library title when only one file is listed.,1 File,1 個檔案
+ui.pdf.whole_page.tooltip,PDF pop-out reading mode that shows one complete page at a time.,Fit the whole page and use the wheel to turn pages.,符合整頁，並使用滾輪翻頁。
+ui.pdf.continuous_scroll.tooltip,PDF pop-out reading mode that fills the window width and scrolls smoothly between pages.,Fit the width and scroll continuously.,符合寬度並連續捲動。
+ui.connection.steam_networking.error,Shown when Steam is connected but multiplayer networking could not start. The player tried to host or join a game.,Steam networking could not be initialized. Please restart Steam and try again.,無法初始化 Steam 網路連線。請重新啟動 Steam 後再試一次。
